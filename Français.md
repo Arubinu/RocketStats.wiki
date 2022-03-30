@@ -1,4 +1,4 @@
-Ce plugin est à destination de la version PC de [RocketLeague](https://www.rocketleague.com), et requière [BakkesMod](https://bakkesmod.com) pour fonctionner. Affichez par exemple votre MMR et vos parties gagnées, que ce soit en jeu ou sur un logiciel de streaming (grâce aux fichiers générés). La version 4 introduit les thèmes et la possibilité d'en crée de A à Z, uniquement à l'aide d'un fichier JSON.
+Ce plugin est à destination de la version PC de [RocketLeague](https://www.rocketleague.com), et requière [BakkesMod](https://bakkesmod.com) pour fonctionner. Affichez par exemple votre MMR et vos parties gagnées, que ce soit en jeu ou sur un logiciel de streaming (grâce aux fichiers générés). La version 4 introduit les thèmes et la possibilité d'en créer de A à Z, uniquement à l'aide d'un fichier JSON.
 
 <table align="center">
   <tr>
