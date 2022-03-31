@@ -23,10 +23,10 @@ Rejoignez-nous sur <a href="https://discord.gg/weBCBE4">Discord</a> !
 
 Pour ajouter des raccourcis clavier (si vous en avez l'utilité), voici la démarche à suivre.
 
-Affichez le menu BakkesMod en appuyant sur __F2__ puis se rendre dans l'onglet "__Bindings__".
-Cliquez ensuite sur __Add__, puis sur __None__ et appuyez sur la touche que vous souhaitez utiliser.
+Affichez le menu BakkesMod en appuyant sur "__F2__" puis se rendre dans l'onglet "__Bindings__".
+Cliquez ensuite sur "__Add__", puis sur __None__ et appuyez sur la touche que vous souhaitez utiliser.
 
-Pour finir, double-cliquez sur la première ligne de la liste, tapez une des commandes ci-dessous, avant de cliquer deux fois sur __Save__ :
+Pour finir, double-cliquez sur la première ligne de la liste, tapez une des commandes ci-dessous, avant de cliquer deux fois sur "__Save__":
  - __Masque l'intégralité du plugin__ (bouton de menu inclus): `togglemenu rocketstats`
  - __Masque uniquement le menu__: `toggle cl_rocketstats_settings 0 1`
 
@@ -49,7 +49,7 @@ Le menu s'affiche et se masque en cliquant sur le logo de RocketStats visible à
     - __Session__: Les données sont remises à zéro au lancement du jeu ou l'activation du plugin,
     - __Mode de Jeu__: De la même façon que "__Session__", mais chaque mode de jeu possède ses informations,
     - __Toujours__: Conserve les informations même lorsque le jeu est relancé,
-    - __Toujours par Mode de Jeu__: De la même façon que "__Always__", mais chaque mode de jeu possède ses informations.
+    - __Toujours par Mode de Jeu__: De la même façon que "__Toujours__", mais chaque mode de jeu possède ses informations.
 3. Tous les thèmes sont listés ici, choisissez celui à afficher,
 4. Réglez la position, la taille, l'inclinaison, ou encore la transparence du thème. En cliquant sur le bouton de chacun d'eux, vous activez le mode de réglage fin, qui vous permettra de régler la valeur au pixel.
 
