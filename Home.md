@@ -1,4 +1,4 @@
-<h1>Consult the documentation in the language of your choice</h1>
+<strong>Consult the documentation in the language of your choice:</strong>
 
-### [English](./English)
-### [Français](./Français)
+##### [English](./English)
+##### [Français](./Français)
