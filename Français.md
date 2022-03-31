@@ -1,4 +1,4 @@
-<img src="https://cdn.discordapp.com/attachments/760906555863597096/954561866171047957/logo.png" width="120" align="left" alt="" />
+<img src="../../blob/themes/images/logo.png?raw=true" width="120" align="left" alt="" />
 <p align="justify">
 Ce plugin est à destination de la version PC de <a href="https://www.rocketleague.com">RocketLeague</a>, et requière <a href="https://bakkesmod.com">BakkesMod</a> pour fonctionner. Affichez par exemple votre MMR et vos parties gagnées, que ce soit en jeu ou sur un logiciel de streaming (grâce aux fichiers générés). La version 4 introduit les thèmes et la possibilité d'en créer de A à Z, uniquement à l'aide d'un fichier <a href="https://wikipedia.org/wiki/JavaScript_Object_Notation">JSON</a>.
 <br /><br />
@@ -34,13 +34,15 @@ Pour finir, double-cliquez sur la première ligne de la liste, tapez une des com
 
 ## Accéder au menu
 
-<img src="images/FRA/button.png" align="center" alt="" />
+<div align="center"><img src="../../blob/themes/images/FRA/button.png?raw=true" alt="" /></div>
+<br />
 
 Le menu s'affiche et se masque en cliquant sur le logo de RocketStats visible à gauche du bouton "__Jouer__". Il est tout à fait possible de l'afficher pendant une partie en affichant le menu pause et cliquant sur le bouton "__Reprendre la partie__".
 
 ## Première partie
 
-<img src="images/FRA/menu-top.png" align="center" alt="" />
+<div align="center"><img src="../../blob/themes/images/FRA/menu-top.png?raw=true" alt="" /></div>
+<br />
 
 1. En cochant cette case, vous activez l'écriture des fichiers, vous permettant d'afficher les données de l'overlay dans une application tierce. Pensez à cocher la case "__Capturer les surcouches tierces__" sur la capture de jeu OBS, pour que RocketStats soit visible aux spectateurs.
 2. Choisissez le mode des informations à utiliser:
@@ -53,7 +55,8 @@ Le menu s'affiche et se masque en cliquant sur le logo de RocketStats visible à
 
 ## Deuxième partie
 
-<img src="images/FRA/menu-bottom.png" align="center" alt="" />
+<div align="center"><img src="../../blob/themes/images/FRA/menu-bottom.png?raw=true" alt="" /></div>
+<br />
 
 1. En cochant cette case, vous activez l'overlay in-game, ce bouton n'interfère pas avec l'écriture des fichiers,
 2. Ouvrez le dossier de RocketStats pour avoir accès aux fichiers d'informations ou au dossier de thèmes,
