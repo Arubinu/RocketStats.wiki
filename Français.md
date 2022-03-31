@@ -60,7 +60,7 @@ Le menu s'affiche et se masque en cliquant sur le logo de RocketStats visible à
 
 1. En cochant cette case, vous activez l'overlay in-game, ce bouton n'interfère pas avec l'écriture des fichiers,
 2. Ouvrez le dossier de RocketStats pour avoir accès aux fichiers d'informations ou au dossier de thèmes,
-3. Permet de recharger le thème actuel, si vous y avez opérer des changements poussés dans son fichier de configuration en JSON. Le bouton "_A_" permet quand à lui, à recharger l'intégralité des thèmes, et donc d'en ajouter ou supprimer en fonction du dossier de thèmes,
+3. Permet de recharger le thème actuel, si vous y avez opérer des changements poussés dans son fichier de configuration en JSON. Le bouton "__A__" permet quand à lui, à recharger l'intégralité des thèmes, et donc d'en ajouter ou supprimer en fonction du dossier de thèmes,
 4. Réinitialise l'intégralité des informations enregistrées depuis la première activation du plugin,
 5. Quelques réglages supplémentaires:
     - __Afficher dans le menu__: Affiche l'overlay dans le menu (donc hors jeu),
