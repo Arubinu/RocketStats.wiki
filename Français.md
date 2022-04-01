@@ -109,5 +109,7 @@ Pour utiliser la police d'écriture utilisée par Rimey, cherchez "__Police__" a
 <div align="center"><img src="../blob/themes/images/rank.png?raw=true" alt="" /></div>
 <br />
 
-Nous mettons aussi à disposition deux fichiers HTML qui sont à ajoutés avec une source de "__Navigateur__" dans OBS, mais vous pouvez aussi glisser ces pages dans le logiciel. Ces pages HTML changeront automatiquement l'image en fonction des fichiers texte générés par le plugin.
+Nous mettons aussi à disposition deux fichiers HTML qui sont à ajoutés avec une source de "__Navigateur__" dans OBS, mais vous pouvez aussi glisser ces pages dans le logiciel. Ils sont trouvable au même endroit dans le dossier "__RocketStats_images__".
+
+Ces pages HTML changeront automatiquement l'image en fonction des fichiers texte générés par le plugin.
 
