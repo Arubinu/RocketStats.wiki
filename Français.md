@@ -71,3 +71,35 @@ Le menu s'affiche et se masque en cliquant sur le logo de RocketStats visible à
     - __Remplacer MMRChange par MMR__: Remplacez l'information MMRChange par celle du MMR sur l'overlay sans modifier son fichier de configuration.
 6. Choisissez les fichiers à écrire lors de la mise à jour des informations (décochez les fichiers non utilisés pour éviter les écritures disque inutiles),
 7. Remplace les valeurs par "__##__" dans le cas où vous ne souhaitez pas connaitre celle-ci (utile pour des prédictions Twitch par exemple).
+
+# Thèmes
+
+## Logiciel de stream
+
+Nous utiliseront ici OBS mais certains logiciels sont similaires.
+Pour afficher l'overlay in-game sur [OBS](https://obsproject.com) lors de l'utilisation d'une source de "__Capture de jeu__", pensez à cocher "__Capturer les surcouches tierces__". Dans le cas contraire vous pourrez choisir d'en avoir un pour vous in-game, et un autre sur OBS pour vos spectateurs.
+
+### Méthodes
+
+Le design présent sur OBS est à votre convenance, mais nous vous proposons deux solutions:
+ - __[Overlay4RocketStats](https://github.com/Arubinu/Overlay4RocketStats)__: Vous propose un système de thèmes à partir d'une source de __Navigateur__,
+ - __[Vidéo par Rimey](https://drive.google.com/file/d/15ye_Iq-1lK_dkQKQvk_Ia5EwbTNEiViG/view?usp=sharing)__: Vous devrez suivre les étapes dans ce cas. La police utilisée [Azonix Regular](https://www.dafont.com/azonix.font). Page [Twitter](https://twitter.com/Rimey_) de Rimey.
+
+### Design
+
+<div align="center"><img src="../blob/themes/images/themebyrimey.png?raw=true" alt="" /></div>
+<br />
+
+Pour ajouter la vidéo de Rimey, il vous faudra ajouter une source "__Média__" et y sélectionner le fichier vidéo précédemment téléchargée après avoir coché la case "__Fichier local__".
+Si ce n'est pas le cas, cochez la case permettant de lire la vidéo en boucle.
+
+### Informations
+
+<div align="center"><img src="../blob/themes/images/files.png?raw=true" alt="" /></div>
+<br />
+
+Maintenant il vous reste à ajouter une source "__Texte__" en cochant la première case à cocher "__Lire depuis un fichier__" pour choisir un des fichiers généré par RocketStats. Pour plus de simplicité, vous pouvez glisser les fichiers qui vous intéressent (un par un) directement dans la fenêtre d'aperçu d'OBS.
+
+Vous pouvez facilement retrouver le dossier depuis le menu RocketStats dans le jeu Rocket League en cliquant sur "__Ouvrir le dossier__". Chaque fichier propose une information différente. Si vous ne souhaitez pas lancer Rocket League, le dossier se trouve généralement au chemin suivant "__%appdata%\bakkesmod\bakkesmod\data\RocketStats__".
+
+Pour utiliser la police d'écriture utilisée par Rimey, cherchez "__Police__" avec l'outil de recherche Windows et ouvrez les "__Paramètres de police__". Relancez OBS et vous pourrez choisir la police d'écriture dans les propriétés de chaque source "__Texte__".
