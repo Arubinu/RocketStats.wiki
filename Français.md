@@ -102,4 +102,12 @@ Maintenant il vous reste à ajouter une source "__Texte__" en cochant la premiè
 
 Vous pouvez facilement retrouver le dossier depuis le menu RocketStats dans le jeu Rocket League en cliquant sur "__Ouvrir le dossier__". Chaque fichier propose une information différente. Si vous ne souhaitez pas lancer Rocket League, le dossier se trouve généralement au chemin suivant "__%appdata%\bakkesmod\bakkesmod\data\RocketStats__".
 
-Pour utiliser la police d'écriture utilisée par Rimey, cherchez "__Police__" avec l'outil de recherche Windows et ouvrez les "__Paramètres de police__". Relancez OBS et vous pourrez choisir la police d'écriture dans les propriétés de chaque source "__Texte__".
+Pour utiliser la police d'écriture utilisée par Rimey, cherchez "__Police__" avec l'outil de recherche Windows et ouvrez les "__Paramètres de police__", glissez ensuite les fichiers de police pour qu'ils soient installés sur le système d'exploitation. Relancez OBS et vous pourrez choisir la police d'écriture dans les propriétés de chaque source "__Texte__".
+
+### Images
+
+<div align="center"><img src="../blob/themes/images/rank.png?raw=true" alt="" /></div>
+<br />
+
+Nous mettons aussi à disposition deux fichiers HTML qui sont à ajoutés avec une source de "__Navigateur__" dans OBS, mais vous pouvez aussi glisser ces pages dans le logiciel. Ces pages HTML changeront automatiquement l'image en fonction des fichiers texte générés par le plugin.
+
