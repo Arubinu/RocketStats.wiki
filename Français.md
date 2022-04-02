@@ -187,7 +187,7 @@ Les principaux paramètres qui acceptent les calculs sont (ce sont tous des enti
   - `y`: position verticale
   - `width`: principalement utilisé pour le rectangle
   - `height`: principalement utilisé pour le rectangle
-  - `x[0-9]` et `y[0-9]`: utilisé par exemple pour un triangle (x1, y1, x2, y2, etc...)
+  - `x[0-9]` et `y[0-9]`: utilisé par exemple pour un triangle (__x1__, __y1__, __x2__, __y2__, etc...)
   - `radius`: ces pourcentages sont basés sur la largeur
 
 Donc soit ils sont présentés directement avec un entier, soit ils sont entourés de guillemets (ce qui est utilisé pour les chaînes de caractères), prenez exemple sur les éléments ci-dessous.
