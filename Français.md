@@ -256,6 +256,8 @@ Cependant, il accepte également "__{{Rank}}__" qui remplacera cet élément par
 }
 ```
 
+À noter que vous pouvez modifier la couleur de l'image avec "__color__".
+
 #### Line
 
 Les lignes fonctionnent en précisant le point de départ et le point final d'une ligne.
