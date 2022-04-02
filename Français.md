@@ -87,7 +87,7 @@ Le design présent sur OBS est à votre convenance, mais nous vous proposons deu
 
 ### Design
 
-<div align="center"><img src="../blob/themes/images/themebyrimey.png?raw=true" alt="" /></div>
+<div align="center"><img src="../blob/themes/images/designbyrimey.png?raw=true" alt="" /></div>
 <br />
 
 Pour ajouter la vidéo de Rimey, il vous faudra ajouter une source "__Média__" et y sélectionner le fichier vidéo précédemment téléchargée après avoir coché la case "__Fichier local__".
