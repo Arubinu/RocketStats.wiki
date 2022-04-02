@@ -163,6 +163,8 @@ Vous trouvez le nom de l'auteur du thème (vous), sa version et sa date, etc...:
 
 "__elements__" quand à lui, inclura les textes, formes, et images. Ajoutez une nouvelle ligne après celle-ci pour séparer les crochets ouvrant et fermant. Vous allez maintenant pouvoir ajouter les éléments qui sont présentés ci-dessous (ceux-ci doivent être séparés par une virgule).
 
+### Modifier un thème
+
 #### Élements
 
 Chaque élément a ses propres paramètres, en voici quelques-uns:
