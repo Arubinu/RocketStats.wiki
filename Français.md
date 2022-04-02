@@ -195,9 +195,9 @@ Donc soit ils sont présentés directement avec un entier, soit ils sont entour�
 #### Texte
 
 Voici les variables acceptés (chaque variable dépend du mode sélectionné):
- - `GameMode`: le mode de jeu actuel (Duel, Chaos, etc.),
- - `Rank`: le rang actuel (Gold III, Champion_II, etc...),
- - `Div`: la division actuelle de votre rang (Div. 4, Div .1),
+ - `GameMode`: le mode de jeu actuel (__Duel__, __Chaos__, etc...),
+ - `Rank`: le rang actuel (__Gold III__, __Champion II__, etc...),
+ - `Div`: la division actuelle de votre rang (__Div. 4__, __Div .1__),
  - `MMR`: vos points dans chaque mode de jeu (permet de calculer votre rang),
  - `MMRChange`: la différence de MMR entre deux parties,
  - `MMRCumulChange`: la différence totale cumulée du __MMR__,
