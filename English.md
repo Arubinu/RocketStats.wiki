@@ -110,6 +110,8 @@ To change the pont of the text sources, search for "**font**" in the Windows sea
 
 <div align="center"><img src="../../blob/themes/images/rank.png?raw=true" alt="Images"></div>
 
+##### TODO
+
 Nous mettons aussi à disposition deux fichiers HTML qui sont à ajoutés avec une source de "**Navigateur**" dans OBS, mais vous pouvez aussi glisser ces pages dans le logiciel. Ils sont trouvable au même endroit dans le dossier "**[RocketStats_images](#informations)**".
 
 Ces pages HTML changeront automatiquement l'image en fonction des fichiers texte générés par le plugin.
