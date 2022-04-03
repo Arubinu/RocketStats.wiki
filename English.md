@@ -1,4 +1,4 @@
-<img src="../../blob/themes/images/logo.png?raw=true" width="120" align="left" alt="RocketStats logo">
+<img src="../blob/themes/images/logo.png?raw=true" width="120" align="left" alt="RocketStats logo">
 <p align="justify">
 This plugin is made for the PC version of <a href="https://www.rocketleague.com">Rocket League</a>, and needs <a href="https://bakkesmod.com">BakkesMod</a> to work. With it, you can display your online MMR and stats on your previous matchs (i.e. win, lose, current streak), whether in-game or in a streaming software (tested on OBS). Version 4 introduces themes and the ability to customize your own overlay, by using a <a href="https://wikipedia.org/wiki/JavaScript_Object_Notation">JSON</a> file.
 <br><br>
@@ -36,14 +36,14 @@ To add hotkeys, you need to:
 
 # Menu
 
-<div align="center"><img src="../../blob/themes/images/FRA/button.png?raw=true" alt="RocketStats Menu Icon"></div>
+<div align="center"><img src="../blob/themes/images/FRA/button.png?raw=true" alt="RocketStats Menu Icon"></div>
 <br>
 
 The menu is toggled using the RS logo visible on the left on the "**Play**" button. You can display it while in a match by entering the RL pause menu and pressing "**Resume game**".
 
 ## 1st part
 
-<div align="center"><img src="../../blob/themes/images/FRA/menu-top.png?raw=true" alt="1st part"></div>
+<div align="center"><img src="../blob/themes/images/FRA/menu-top.png?raw=true" alt="1st part"></div>
 <br>
 
 1. By ticking this box, you will enable output files. You can use these to integrate RS data into your stream by using a third-party software (i.g. OBS).<br>***Note:*** Check the `Capture third-party overlays` box on the OBS game capture to make the RS overlay visible to your viewers.
@@ -57,7 +57,7 @@ The menu is toggled using the RS logo visible on the left on the "**Play**" butt
 
 ## 2nd part
 
-<div align="center"><img src="../../blob/themes/images/FRA/menu-bottom.png?raw=true" alt="2nd part"></div>
+<div align="center"><img src="../blob/themes/images/FRA/menu-bottom.png?raw=true" alt="2nd part"></div>
 <br>
 
 1. Ticking this box will enable InGame overlay.
@@ -90,14 +90,14 @@ Here is 2 examples of OBS overlays to get you started :
 
 ### Video
 
-<div align="center"><img src="../../blob/themes/images/designbyrimey.png?raw=true" alt="Preview overlay by Rimey_"></div>
+<div align="center"><img src="../blob/themes/images/designbyrimey.png?raw=true" alt="Preview overlay by Rimey_"></div>
 
 To add Rimey's video, you will have to download the video (linked above), add a "**Media**" source (select the downloaded video on your computer) and check the "**Local file**" box.
 If this isn't the case, tick the box to loop the video.
 
 ### Data
 
-<div align="center"><img src="../../blob/themes/images/files.png?raw=true" alt="RocketStats files"></div>
+<div align="center"><img src="../blob/themes/images/files.png?raw=true" alt="RocketStats files"></div>
 
 Now you need to add a "**Text**" source and tick the first box "**Read from file**" to select a RocketStats generated file. You can simply Drag and Drop the files from your explorer to your OBS scene to add them.
 
@@ -108,7 +108,7 @@ To change the pont of the text sources, search for "**font**" in the Windows sea
 
 ### Images
 
-<div align="center"><img src="../../blob/themes/images/rank.png?raw=true" alt="Images"></div>
+<div align="center"><img src="../blob/themes/images/rank.png?raw=true" alt="Images"></div>
 
 ##### TODO
 
