@@ -120,6 +120,8 @@ Let's focus on themes, the newest feature of this plugin.
 
 Themes are entirely customizable. To create one you have to use the JSON format (a structured text file).
 
+### Elements
+
 We allowed 3 different types of elements that you can move freely on the screen.
 - Text (with variables)
 - Shapes (i.g. rectangle, triangle, ...)
@@ -132,113 +134,105 @@ To create a theme, start by creating a folder in "**[RocketStats_themes](#text-s
 In that folder, create a file called "**config.json**" which will contain everything to render the overlay correctly.<br>
 **Note: Make sure you can see the file extensions to prevent calling the file "_config.json.txt_" instead of "_config.json_".**
 
-Basic tree of a theme:
+Example tree of a theme:
 ```
 (theme_name)/
-├─── fonts/
+├─── fonts/ (required if using custom fonts)
 │    └─── Arial.ttf
-├─── images/
+├─── images/  (required if using images)
 │    └─── background.png
-├─── config.json
+├─── config.json (required)
 └─── screenshot.png
 ```
 
 Here is an example of a JSON theme file (config.json):
 ```json
 {
-	"author":	"Arubinu42",
-	"version":	"v1.0.0",
-	"date":		"07/29/2019",
-	"x":		0.0,
-	"y":		0.0,
-	"width":	576,
-	"height":	40,
-	"font":		["myfont.ttf", 42],
-	"scale":	1.0,
-	"opacity":	1.0,
-	"elements": [
-	]
+	"author": "Arubinu42",
+	"version": "v1.0.0",
+	"date": "07/29/2019",
+	"x": 0.0,
+	"y": 0.0,
+	"width": 576,
+	"height": 40,
+	"font": ["myfont.ttf", 42],
+	"scale": 1.0,
+	"opacity": 1.0,
+	"elements": []
 }
 ```
 
-Vous trouvez le nom de l'auteur du thème (vous), sa version et sa date, etc...:
- - `x` et `y`: position (réglable depuis l'interface puis, en pourcentage de **0.0** à **1.0** ou en calcul),
- - `width` et `height`: taille (permet d'utiliser les pourcentages sur les éléments),
- - `font`: si vous souhaitez utiliser une police d'écriture spécifique (contient le nom dans le dossier "**fonts**" ainsi que la taille de base une fois importé),
- - `scale`: zoom (réglable depuis l'interface),
- - `rotate`: inclinaison (réglable depuis l'interface),
- - `opacity`: transparence (plus ou moins visible, réglable depuis l'interface).
+Every numerical field can be modified in the RocketStats menu.
+- `x`: base position on the x axis
+- `y`: base position on the y axis
+- `width`: overlay width (mandatory to use percentages)
+- `height`: overlay height (mandatory to use percentages)
+- `font`: if you want to use a specific font, format: `[{name}, {size}]`, name is the font name in the "**fonts**" folder and size is the base font size (can be changed with the scale factor)
+- `scale` [0 - 10 +/- 0.001]: base scale
+- `rotate` [-180 - 180 +/- 0.01]: base rotation
+- `opacity` [0 - 1 +/- 0.01]: alpha value (transparency)
+- `elements` is a list that will contain every [element](#elements) in your theme.
 
-"**elements**" quand à lui, inclura les textes, formes, et images. Ajoutez une nouvelle ligne après celle-ci pour séparer les crochets ouvrant et fermant. Vous allez maintenant pouvoir ajouter les éléments qui sont présentés ci-dessous (ceux-ci doivent être séparés par une virgule).
+### Edit a theme
 
-### Modifier un thème
+#### Parameters
 
-#### Élements
+Each element is made up of several parameters.
 
-Chaque élément a ses propres paramètres, en voici quelques-uns:
- - `visible`: permet de forcer le masquage d'un élément, en le mettant à "**false**" (**true** ou **false**),
- - `name`: le nom n'est pas important pour le moment, mais prévoyez de différencier vos éléments pour les versions ultérieures,
- - `value`: est souvent utilisé pour les textes, et peut inclure des variables (exemple: **{{MMR}}**),
- - `align`: prend trois valeurs pour l'alignement horizontal (**left**, **center**, **right**),
- - `valign`: prend trois valeurs pour l'alignement vertical (**top**, **middle**, **bottom**),
- - `color`: cette couleur est au format RGB ou RGBA (le canal alpha est en pourcentage de **0.0** à **1.0**),
- - `fill`: couleur de remplissage d'une forme (fonctionne de la même manière que "**color**"),
- - `stroke`: couleur du contour d'une forme (fonctionne de la même manière que "**color**", celui-ci est centré donc dépasse à l'extérieur comme à l'intérieur en fonction de l'épaisseur),
- - `rotate`: l'inclinaison s'ajoute à l'inclinaison globale (en degrés de **-180.0** à **180.0**),
- - `opacity`: l'opacité s'ajoute à l'opacité globale, mais aussi de chaque couleur (pourcentage de **0.0** à **1.0**),
- - `transform`: si vous souhaitez mettre votre texte en majuscule, en minuscule ou uniquement la première lettre de chaque mot (**upper**, **lower**, **capitalize**).
+- `visible` [true|false]: element will be displayed
+- `name`: may be used in future versions
+- `value`: text parameter, can include [variables](#variables)
+- `align` [left|center|right]: horizontal alignment
+- `valign` [top|middle|bottom]: horizontal alignment
+- `color` [RED, GREEN, BLUE[, ALPHA]]: alpha channel is a percentage between 0.0 and 1.0
+- `fill`: fill color of a shape (same format as "**color**")
+- `stroke`: outline color of a shape (same format as "**color**")
+- `rotate`: rotation of the element (in degrees from **-180.0** to **180.0**)
+- `opacity` [0 - 1 +/- 0.01]: global opacity of the element
+- `transform` [upper|lower|capitalize]: text transformation
+  - `upper`: convert to uppercase
+  - `lower`: convert to lowercase
+  - `capitalize`: 1st letter uppercase for every word, rest is lowercase
 
-Certains paramètres acceptent les calculs (pour vous permettre de jouer avec les pourcentages).
+#### Variables
 
-Les principaux paramètres qui acceptent les calculs sont (ce sont tous des entiers):
-  - `x`: position horizontale
-  - `y`: position verticale
-  - `width`: principalement utilisé pour le rectangle
-  - `height`: principalement utilisé pour le rectangle
-  - `x[0-9]` et `y[0-9]`: utilisé par exemple pour un triangle (**x1**, **y1**, **x2**, **y2**, etc...)
-  - `radius`: ces pourcentages sont basés sur la largeur
+To use variables in text elements, you need to enclose the variable name with double curly brackets (i.g. for mmr variable: `"MMR: {{MMR}}"` will display `MMR: 1000` if you have 1000 MMR)
 
-Donc soit ils sont présentés directement avec un entier, soit ils sont entourés de guillemets (ce qui est utilisé pour les chaînes de caractères), prenez exemple sur les éléments ci-dessous.
+Available variables:
+ - `GameMode`: current gamemode (**Duel**, **Chaos**, ...)
+ - `Rank`: current rank (**Gold III**, **Champion II**, etc)
+ - `Div`: current rank division (**Div. 4**, **Div. 1**)
+ - `MMR`: MMR in current gamemode,
+ - `MMRChange`: last change in your MMR (delta for 1 match)
+ - `MMRCumulChange`: total change in your MMR (delta for whole session)
+ - `Win`: number of matches won
+ - `Loss`: number of matches lost
+ - `Streak`: curent streak
+ - `Demolition`: demos count
+ - `DemolitionsCumul`: demos count in current session
+ - `DemolitionsMatch`: demos count in current match (regardless of player)
+ - `Death`: death count
+ - `DeathCumul`: death count in current session
+ - `DeathMatch`: death count in current match (regardless of player)
 
-#### Texte
-
-Voici les variables acceptés (chaque variable dépend du mode sélectionné):
- - `GameMode`: le mode de jeu actuel (**Duel**, **Chaos**, etc...),
- - `Rank`: le rang actuel (**Gold III**, **Champion II**, etc...),
- - `Div`: la division actuelle de votre rang (**Div. 4**, **Div .1**),
- - `MMR`: vos points dans chaque mode de jeu (permet de calculer votre rang),
- - `MMRChange`: la différence de MMR entre deux parties,
- - `MMRCumulChange`: la différence totale cumulée du **MMR**,
- - `Win`: le nombre de parties gagnés,
- - `Loss`: le nombre de parties perdues,
- - `Streak`: le nombre de parties gagnées ou perdues d'affilées,
- - `Demolition`: le nombre de fois où vous détruisez des adversaires,
- - `DemolitionsCumul`: le nombre de démolitions cumulées,
- - `DemolitionsMatch`: le nombre de démolitions dans le match,
- - `Death`: le nombre de fois où vous avez été détruit,
- - `DeathCumul`: le nombre de fois où vous avez été détruit, cumulé,
- - `DeathMatch`: le nombre de fois où vous avez été détruit du match.
-
-Comme vous pouvez le voir, le texte comprend une variable précédée d'un titre. Vous pouvez l'arranger comme bon vous semble.
-
+Text element example:
 ```json
 {
-	"name":			"mmr",
-	"type":			"text",
-	"value":		"My MMR: {{MMR}}",
-	"x":			170,
-	"y":			20,
-	"align":		"right",
-	"valign":		"middle",
-	"color":		[ 255, 255, 255 ],
-	"scale":		1.2
+	"name": "mmr",
+	"type": "text",
+	"value": "My MMR: {{MMR}}",
+	"x": 170,
+	"y": 20,
+	"align": "right",
+	"valign": "middle",
+	"color": [255, 255, 255],
+	"scale": 1.2
 }
 ```
 
 #### Image
 
-Les images sont chargées à partir du dossier "**images**" dans le dossier du thème:
-
+Images are loaded from the "**images**" folder in the theme folder
 ```json
 {
 	"name":			"background",
