@@ -48,14 +48,14 @@ Le menu s'affiche et se masque en cliquant sur le logo de RocketStats visible à
 <div align="center"><img src="../blob/themes/images/FRA/menu-top.png?raw=true" alt="" /></div>
 <br />
 
-1. En cochant cette case, vous activez l'écriture des fichiers, vous permettant d'afficher les données de l'overlay dans une application tierce. Pensez à cocher la case "__Capturer les surcouches tierces__" sur la capture de jeu OBS, pour que RocketStats soit visible aux spectateurs.
+1. En cochant cette case, vous activez l'écriture des fichiers, vous permettant d'afficher les données de l'overlay dans une application tierce. Pensez à cocher la case `Capturer les surcouches tierces` sur la capture de jeu OBS, pour que RocketStats soit visible aux spectateurs.
 2. Choisissez le mode des informations à utiliser:
     - __Session__: Les données sont remises à zéro au lancement du jeu ou l'activation du plugin,
     - __Mode de Jeu__: De la même façon que "__Session__", mais chaque mode de jeu possède ses informations,
     - __Toujours__: Conserve les informations même lorsque le jeu est relancé,
     - __Toujours par Mode de Jeu__: De la même façon que "__Toujours__", mais chaque mode de jeu possède ses informations.
 3. Tous les thèmes sont listés ici, choisissez celui à afficher,
-4. Réglez la position, la taille, l'inclinaison, ou encore la transparence du thème. En cliquant sur le bouton de chacun d'eux, vous activez le mode de réglage fin, qui vous permettra de régler la valeur au pixel.
+4. Réglez la position, la taille, l'inclinaison, ou encore la transparence du thème.<br />En cliquant sur le bouton de chacun d'eux, vous activez le mode de réglage fin, qui vous permettra de régler la valeur au pixel.
 
 ## Deuxième partie
 
