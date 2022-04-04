@@ -39,7 +39,7 @@ To add hotkeys, you need to:
 <div align="center"><img src="../blob/themes/images/INT/button.png?raw=true" alt="RocketStats Menu Icon"></div>
 <br />
 
-The menu is toggled using the RS logo visible on the left on the "**Play**" button. You can display it while in a match by entering the RL pause menu and pressing "**Resume game**".
+The menu is toggled using the RS logo visible on the left on the "__Play__" button. You can display it while in a match by entering the RL pause menu and pressing "__Resume game__".
 
 ## 1st part
 
@@ -62,7 +62,7 @@ The menu is toggled using the RS logo visible on the left on the "**Play**" butt
 
 1. Ticking this box will enable InGame overlay,
 2. Open RocketStats folder to manage installed themes and view OBS files,
-3. Reload current theme file from disk (**A** button reloads all themes to add or delete some),
+3. Reload current theme file from disk ("__A__" button reloads all themes to add or delete some),
 4. Reset all saved stats,
 5. Additional settings:
     - __Show in menu__: Display overlay in a menu (when not in a match),
@@ -78,42 +78,42 @@ The menu is toggled using the RS logo visible on the left on the "**Play**" butt
 
 ## Streaming Software
 
-We use OBS in this wiki but other similar software also works.<br />To display the overlay on [OBS](https://obsproject.com) with a **Game capture** source, you need to check that the `Capture third-party overlays` is ticked.
+We use OBS in this wiki but other similar software also works.<br />To display the overlay on [OBS](https://obsproject.com) with a __Game capture__ source, you need to check that the `Capture third-party overlays` is ticked.
 
 You can also use the given files to create your own overlay directly into OBS.
 
 ### Methods
 
 Here is 2 examples of OBS overlays to get you started :
- - **[Overlay4RocketStats](https://github.com/Arubinu/Overlay4RocketStats)**: Theme based on a **Browser** source
- - **[Video by Rimey](https://drive.google.com/file/d/15ye_Iq-1lK_dkQKQvk_Ia5EwbTNEiViG/view?usp=sharing)**: Steps to use this overlay follows. Font used is [Azonix Regular](https://www.dafont.com/azonix.font). Video by [Rimey](https://twitter.com/Rimey_).
+ - __[Overlay4RocketStats](https://github.com/Arubinu/Overlay4RocketStats)__: Theme based on a __Browser__ source
+ - __[Video by Rimey](https://drive.google.com/file/d/15ye_Iq-1lK_dkQKQvk_Ia5EwbTNEiViG/view?usp=sharing)__: Steps to use this overlay follows. Font used is [Azonix Regular](https://www.dafont.com/azonix.font). Video by [Rimey](https://twitter.com/Rimey_).
 
-### Video
+### Design
 
 <div align="center"><img src="../blob/themes/images/designbyrimey.png?raw=true" alt="Preview overlay by Rimey_"></div>
 <br />
 
-To add Rimey's video, you will have to download the video (linked above), add a "**Media**" source (select the downloaded video on your computer) and check the "**Local file**" box.
+To add Rimey's video, you will have to download the video (linked above), add a "__Media__" source (select the downloaded video on your computer) and check the "__Local file__" box.
 If this isn't the case, tick the box to loop the video.
 
-### Text
+### Informations
 
 <div align="center"><img src="../blob/themes/images/files.png?raw=true" alt="RocketStats files"></div>
 <br />
 
-Now you need to add a "**Text**" source and tick the first box "**Read from file**" to select a RocketStats generated file. You can simply Drag and Drop the files from your explorer to your OBS scene to add them.
+Now you need to add a "__Text__" source and tick the first box "__Read from file__" to select a RocketStats generated file. You can simply Drag and Drop the files from your explorer to your OBS scene to add them.
 
-You can use the "**Open folder**" button in the RS menu to directly open the folder with all the available text files.
-Path should be "**%appdata%\bakkesmod\bakkesmod\data\RocketStats**" on Windows.
+You can use the "__Open folder__" button in the RS menu to directly open the folder with all the available text files.
+Path should be "__%appdata%\bakkesmod\bakkesmod\data\RocketStats__" on Windows.
 
-To change the pont of the text sources, search for "**font**" in the Windows search bar and open "**Font settings**". From there, you can drag and drop the font you want to use to install it. Restart OBS and select the newly installed font in your text sources.
+To change the pont of the text sources, search for "__font__" in the Windows search bar and open "__Font settings__". From there, you can drag and drop the font you want to use to install it. Restart OBS and select the newly installed font in your text sources.
 
 ### Images
 
 <div align="center"><img src="../blob/themes/images/rank.png?raw=true" alt="Images"></div>
 <br />
 
-2 HTML files are available to use with a **Browser** source in OBS to display your rank and boost status (you can also drag & drop them just like **Text** sources). [See above](#text-sources) for location.
+2 HTML files are available to use with a __Browser__ source in OBS to display your rank and boost status (you can also drag & drop them just like __Text__ sources). [See above](#text-sources) for location.
 
 These HTML files will magically reload its content to match text files generated by the plugin.
 
@@ -132,10 +132,10 @@ We allowed 3 different types of elements that you can move freely on the screen.
 
 ### Create a theme
 
-To create a theme, start by creating a folder in "**[RocketStats_themes](#text-sources)**". The name of that folder will be the name of the theme.
+To create a theme, start by creating a folder in "__[RocketStats_themes](#text-sources)__". The name of that folder will be the name of the theme.
 
-In that folder, create a file called "**config.json**" which will contain everything to render the overlay correctly.<br />
-**Note: Make sure you can see the file extensions to prevent calling the file "_config.json.txt_" instead of "_config.json_".**
+In that folder, create a file called "__config.json__" which will contain everything to render the overlay correctly.<br />
+__Note: Make sure you can see the file extensions to prevent calling the file "_config.json.txt_" instead of "_config.json_".__
 
 Example tree of a theme:
 ```
@@ -201,9 +201,9 @@ Each element is made up of several parameters:
 To use variables in text elements, you need to enclose the variable name with double curly brackets (i.g. for mmr variable: `"MMR: {{MMR}}"` will display `MMR: 1000` if you have 1000 MMR)
 
 Available variables:
- - `GameMode`: current gamemode (**Duel**, **Chaos**, ...),
- - `Rank`: current rank (**Gold III**, **Champion II**, etc),
- - `Div`: current rank division (**Div. 4**, **Div. 1**),
+ - `GameMode`: current gamemode (__Duel__, __Chaos__, ...),
+ - `Rank`: current rank (__Gold III__, __Champion II__, etc),
+ - `Div`: current rank division (__Div. 4__, __Div. 1__),
  - `MMR`: MMR in current gamemode,
  - `MMRChange`: last change in your MMR (delta for 1 match),
  - `MMRCumulChange`: total change in your MMR (delta for whole session),
