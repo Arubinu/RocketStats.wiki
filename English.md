@@ -36,14 +36,14 @@ To add hotkeys, you need to:
 
 # Menu
 
-<div align="center"><img src="../blob/themes/images/FRA/button.png?raw=true" alt="RocketStats Menu Icon"></div>
+<div align="center"><img src="../blob/themes/images/INT/button.png?raw=true" alt="RocketStats Menu Icon"></div>
 <br>
 
 The menu is toggled using the RS logo visible on the left on the "**Play**" button. You can display it while in a match by entering the RL pause menu and pressing "**Resume game**".
 
 ## 1st part
 
-<div align="center"><img src="../blob/themes/images/FRA/menu-top.png?raw=true" alt="1st part"></div>
+<div align="center"><img src="../blob/themes/images/INT/menu-top.png?raw=true" alt="1st part"></div>
 <br>
 
 1. By ticking this box, you will enable output files. You can use these to integrate RS data into your stream by using a third-party software (i.g. OBS).<br>***Note:*** Check the `Capture third-party overlays` box on the OBS game capture to make the RS overlay visible to your viewers.
@@ -57,7 +57,7 @@ The menu is toggled using the RS logo visible on the left on the "**Play**" butt
 
 ## 2nd part
 
-<div align="center"><img src="../blob/themes/images/FRA/menu-bottom.png?raw=true" alt="2nd part"></div>
+<div align="center"><img src="../blob/themes/images/INT/menu-bottom.png?raw=true" alt="2nd part"></div>
 <br>
 
 1. Ticking this box will enable InGame overlay.
