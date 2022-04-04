@@ -88,8 +88,8 @@ Dans le cas contraire vous pourrez choisir d'en avoir un pour vous in-game, et u
 ### Méthodes
 
 Le design présent sur OBS est à votre convenance, mais nous vous proposons deux solutions:
- - __[Overlay4RocketStats](https://github.com/Arubinu/Overlay4RocketStats)__: Vous propose un système de thèmes à partir d'une source de __Navigateur__,
- - __[Vidéo par Rimey](https://drive.google.com/file/d/15ye_Iq-1lK_dkQKQvk_Ia5EwbTNEiViG/view?usp=sharing)__: Vous devrez suivre les étapes dans ce cas. La police utilisée [Azonix Regular](https://www.dafont.com/azonix.font). Vidéo par [Rimey](https://twitter.com/Rimey_).
+- __[Overlay4RocketStats](https://github.com/Arubinu/Overlay4RocketStats)__: Vous propose un système de thèmes à partir d'une source de __Navigateur__,
+- __[Vidéo par Rimey](https://drive.google.com/file/d/15ye_Iq-1lK_dkQKQvk_Ia5EwbTNEiViG/view?usp=sharing)__: Vous devrez suivre les étapes dans ce cas. La police utilisée [Azonix Regular](https://www.dafont.com/azonix.font). Vidéo par [Rimey](https://twitter.com/Rimey_).
 
 ### Design
 
@@ -128,9 +128,9 @@ Toutes les données du thème sont fournies au plugin par un fichier JSON (qui e
 ### Elements
 
 Nous avons autorisé 3 types d'éléments différents que vous pouvez déplacer librement sur l'écran:
- - __Textes__ (avec variables),
- - __Formes__ (ex: rectangle, triangle, ...),
- - __Images__ (animations prochainement supportés).
+- __Textes__ (avec variables),
+- __Formes__ (ex: rectangle, triangle, ...),
+- __Images__ (animations prochainement supportés).
 
 ### Créer un thème
 
@@ -167,72 +167,72 @@ Voici un exemple de fichier de thème vide, nous ajouterons les éléments par l
 ```
 
 Vous trouvez le nom de l'auteur du thème (vous), sa version et sa date, etc...:
- - `x`: position sur l'axe X (réglable depuis l'interface, en pourcentage de __0.0__ à __1.0__ ou en calcul)
- - `y`: position sur l'axe Y (réglable depuis l'interface, en pourcentage de __0.0__ à __1.0__ ou en calcul),
- - `width`: taille sur l'axe X (permet d'utiliser les pourcentages sur les éléments),
- - `height`: taille sur l'axe Y (permet d'utiliser les pourcentages sur les éléments),
- - `font`: si vous souhaitez utiliser une police d'écriture, format: `[{nom}, {taille}]`, le nom est le nom de la police dans le dossier "__fonts__" et la taille est la taille de base de la police (vous pouvez utiliser "__scale__" pour la changer avec des pourcentages),
- - `scale` [0 - 10 +/- 0.001]: zoom (réglable depuis l'interface),
- - `rotate` [-180 - 180 +/- 0.01]: inclinaison (réglable depuis l'interface),
- - `opacity` [0 - 1 +/- 0.01]: transparence (plus ou moins visible, réglable depuis l'interface).
- - `elements`: inclura les [éléments](#elements) du thème (ajoutez une nouvelle ligne après celle-ci pour séparer les crochets ouvrant et fermant pour y ajouter les éléments et doivent être séparés par une virgule).
+- `x`: position sur l'axe X (réglable depuis l'interface, en pourcentage de __0.0__ à __1.0__ ou en calcul)
+- `y`: position sur l'axe Y (réglable depuis l'interface, en pourcentage de __0.0__ à __1.0__ ou en calcul),
+- `width`: taille sur l'axe X (permet d'utiliser les pourcentages sur les éléments),
+- `height`: taille sur l'axe Y (permet d'utiliser les pourcentages sur les éléments),
+- `font`: si vous souhaitez utiliser une police d'écriture, format: `[{nom}, {taille}]`, le nom est le nom de la police dans le dossier "__fonts__" et la taille est la taille de base de la police (vous pouvez utiliser "__scale__" pour la changer avec des pourcentages),
+- `scale` [0 - 10 +/- 0.001]: zoom (réglable depuis l'interface),
+- `rotate` [-180 - 180 +/- 0.01]: inclinaison (réglable depuis l'interface),
+- `opacity` [0 - 1 +/- 0.01]: transparence (plus ou moins visible, réglable depuis l'interface).
+- `elements`: inclura les [éléments](#elements) du thème (ajoutez une nouvelle ligne après celle-ci pour séparer les crochets ouvrant et fermant pour y ajouter les éléments et doivent être séparés par une virgule).
 
 ### Modifier un thème
 
 #### Paramètres
 
 Chaque élément a ses propres paramètres, en voici quelques-uns:
- - `visible` [true|false]: permet de forcer le masquage d'un élément, en le mettant à "__false__",
- - `name`: le nom n'est pas important pour le moment, mais prévoyez de différencier vos éléments pour les versions ultérieures,
- - `value`: est souvent utilisé pour les textes, et peut inclure des [variables](#text),
- - `align` [left|center|right]: prend trois valeurs pour l'alignement horizontal,
-  - `left`: alignement à gauche (valeur par défaut),
-  - `center`: alignement à centré,
-  - `right`: alignement à droite.
- - `valign` [top|middle|bottom]: prend trois valeurs pour l'alignement vertical,
-  - `top`: alignement en haut (valeur par défaut),
-  - `middle`: alignement centré,
-  - `bottom`: alignement en bas.
- - `color` [rouge, vert, bleu[, alpha]]: le canal alpha est en pourcentage de __0.0__ à __1.0__,
- - `fill`: couleur de remplissage d'une forme (fonctionne de la même manière que "__color__"),
- - `stroke`: couleur du contour d'une forme (fonctionne de la même manière que "__color__", celui-ci est centré donc dépasse à l'extérieur comme à l'intérieur en fonction de l'épaisseur),
- - `rotate` [-180 - 180 +/- 0.01]: l'inclinaison s'ajoute à l'inclinaison globale (en degrés),
- - `opacity` [0 - 1 +/- 0.01]: l'opacité s'ajoute à l'opacité globale, mais aussi de chaque couleur,
- - `transform`: transformation du texte.
-  - `upper`: converti en majuscules,
-  - `lower`: converti en minuscules,
-  - `capitalize`: première lettre de chaque mot en majuscule, le reste en minuscules.
+- `visible` [true|false]: permet de forcer le masquage d'un élément, en le mettant à "__false__",
+- `name`: le nom n'est pas important pour le moment, mais prévoyez de différencier vos éléments pour les versions ultérieures,
+- `value`: est souvent utilisé pour les textes, et peut inclure des [variables](#text),
+- `align` [left|center|right]: prend trois valeurs pour l'alignement horizontal,
+    - `left`: alignement à gauche (valeur par défaut),
+    - `center`: alignement à centré,
+    - `right`: alignement à droite.
+- `valign` [top|middle|bottom]: prend trois valeurs pour l'alignement vertical,
+    - `top`: alignement en haut (valeur par défaut),
+    - `middle`: alignement centré,
+    - `bottom`: alignement en bas.
+- `color` [rouge, vert, bleu[, alpha]]: le canal alpha est en pourcentage de __0.0__ à __1.0__,
+- `fill`: couleur de remplissage d'une forme (fonctionne de la même manière que "__color__"),
+- `stroke`: couleur du contour d'une forme (fonctionne de la même manière que "__color__", celui-ci est centré donc dépasse à l'extérieur comme à l'intérieur en fonction de l'épaisseur),
+- `rotate` [-180 - 180 +/- 0.01]: l'inclinaison s'ajoute à l'inclinaison globale (en degrés),
+- `opacity` [0 - 1 +/- 0.01]: l'opacité s'ajoute à l'opacité globale, mais aussi de chaque couleur,
+- `transform`: transformation du texte.
+    - `upper`: converti en majuscules,
+    - `lower`: converti en minuscules,
+    - `capitalize`: première lettre de chaque mot en majuscule, le reste en minuscules.
 
 Certains paramètres acceptent les calculs (pour vous permettre de jouer avec les pourcentages).
 
 Les principaux paramètres qui acceptent les calculs sont (ce sont tous des entiers):
- - `x`: position horizontale,
- - `y`: position verticale,
- - `width`: principalement utilisé pour le rectangle,
- - `height`: principalement utilisé pour le rectangle,
- - `x[0-9]` et `y[0-9]`: utilisé par exemple pour un triangle (__x1__, __y1__, __x2__, __y2__, etc...),
- - `radius`: ces pourcentages sont basés sur la largeur.
+- `x`: position horizontale,
+- `y`: position verticale,
+- `width`: principalement utilisé pour le rectangle,
+- `height`: principalement utilisé pour le rectangle,
+- `x[0-9]` et `y[0-9]`: utilisé par exemple pour un triangle (__x1__, __y1__, __x2__, __y2__, etc...),
+- `radius`: ces pourcentages sont basés sur la largeur.
 
 Donc soit ils sont présentés directement avec un entier, soit ils sont entourés de guillemets (ce qui est utilisé pour les chaînes de caractères), prenez exemple sur les éléments ci-dessous.
 
 #### Texte
 
 Voici les variables acceptés (chaque variable dépend du mode sélectionné):
- - `GameMode`: le mode de jeu actuel (__Duel__, __Chaos__, etc...),
- - `Rank`: le rang actuel (__Gold III__, __Champion II__, etc...),
- - `Div`: la division actuelle de votre rang (__Div. 4__, __Div .1__),
- - `MMR`: vos points dans chaque mode de jeu (permet de calculer votre rang),
- - `MMRChange`: la différence de MMR entre deux parties,
- - `MMRCumulChange`: la différence totale cumulée du __MMR__,
- - `Win`: le nombre de parties gagnés,
- - `Loss`: le nombre de parties perdues,
- - `Streak`: le nombre de parties gagnées ou perdues d'affilées,
- - `Demolition`: le nombre de fois où vous détruisez des adversaires,
- - `DemolitionsCumul`: le nombre de démolitions cumulées,
- - `DemolitionsMatch`: le nombre de démolitions dans le match,
- - `Death`: le nombre de fois où vous avez été détruit,
- - `DeathCumul`: le nombre de fois où vous avez été détruit, cumulé,
- - `DeathMatch`: le nombre de fois où vous avez été détruit du match.
+- `GameMode`: le mode de jeu actuel (__Duel__, __Chaos__, etc...),
+- `Rank`: le rang actuel (__Gold III__, __Champion II__, etc...),
+- `Div`: la division actuelle de votre rang (__Div. 4__, __Div .1__),
+- `MMR`: vos points dans chaque mode de jeu (permet de calculer votre rang),
+- `MMRChange`: la différence de MMR entre deux parties,
+- `MMRCumulChange`: la différence totale cumulée du __MMR__,
+- `Win`: le nombre de parties gagnés,
+- `Loss`: le nombre de parties perdues,
+- `Streak`: le nombre de parties gagnées ou perdues d'affilées,
+- `Demolition`: le nombre de fois où vous détruisez des adversaires,
+- `DemolitionsCumul`: le nombre de démolitions cumulées,
+- `DemolitionsMatch`: le nombre de démolitions dans le match,
+- `Death`: le nombre de fois où vous avez été détruit,
+- `DeathCumul`: le nombre de fois où vous avez été détruit, cumulé,
+- `DeathMatch`: le nombre de fois où vous avez été détruit du match.
 
 Comme vous pouvez le voir, le texte comprend une variable précédée d'un titre. Vous pouvez l'arranger comme bon vous semble.
 
