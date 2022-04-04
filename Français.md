@@ -48,7 +48,7 @@ Le menu s'affiche et se masque en cliquant sur le logo de RocketStats visible à
 <div align="center"><img src="../blob/themes/images/FRA/menu-top.png?raw=true" alt="" /></div>
 <br />
 
-1. En cochant cette case, vous activez l'écriture des fichiers, vous permettant d'afficher les données de l'overlay dans une application tierce. Pensez à cocher la case `Capturer les surcouches tierces` sur la capture de jeu OBS, pour que RocketStats soit visible aux spectateurs.
+1. En cochant cette case, vous activez l'écriture des fichiers, vous permettant d'afficher les données de l'overlay dans une application tierce.<br />***Note:*** Pensez à cocher la case `Capturer les surcouches tierces` sur la capture de jeu OBS, pour que RocketStats soit visible aux spectateurs.
 2. Choisissez le mode des informations à utiliser:
     - __Session__: Les données sont remises à zéro au lancement du jeu ou l'activation du plugin,
     - __Mode de Jeu__: De la même façon que "__Session__", mais chaque mode de jeu possède ses informations,
@@ -89,7 +89,7 @@ Dans le cas contraire vous pourrez choisir d'en avoir un pour vous in-game, et u
 
 Le design présent sur OBS est à votre convenance, mais nous vous proposons deux solutions:
  - __[Overlay4RocketStats](https://github.com/Arubinu/Overlay4RocketStats)__: Vous propose un système de thèmes à partir d'une source de __Navigateur__,
- - __[Vidéo par Rimey](https://drive.google.com/file/d/15ye_Iq-1lK_dkQKQvk_Ia5EwbTNEiViG/view?usp=sharing)__: Vous devrez suivre les étapes dans ce cas. La police utilisée [Azonix Regular](https://www.dafont.com/azonix.font). Page [Twitter](https://twitter.com/Rimey_) de Rimey.
+ - __[Vidéo par Rimey](https://drive.google.com/file/d/15ye_Iq-1lK_dkQKQvk_Ia5EwbTNEiViG/view?usp=sharing)__: Vous devrez suivre les étapes dans ce cas. La police utilisée [Azonix Regular](https://www.dafont.com/azonix.font). Vidéo par [Rimey](https://twitter.com/Rimey_).
 
 ### Design
 
