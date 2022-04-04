@@ -32,7 +32,7 @@ To add hotkeys, you need to:
 - Type the command that you want to bind to that key,
     - `togglemenu rocketstats`: hide IG overlay completely (with menu button),
     - `toggle cl_rocketstats_settings 0 1`: hide RS menu only.
-- Double click on "__Save__".
+- Click on both "__Save__" buttons.
 
 # Menu
 
