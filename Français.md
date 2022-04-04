@@ -19,6 +19,33 @@ Rejoignez-nous sur <a href="https://discord.gg/weBCBE4">Discord</a> !
   </tr>
 </table>
 
+# Installation
+
+## BakkesMod
+
+<div align="center"><img src="../blob/themes/images/install.png?raw=true" alt="" /></div>
+<br />
+
+Cliquez simplement sur le bouton "__Install with BakkesMod__" de la page RocketStats du site de BakkesMod.
+
+## GitHub
+
+<div align="center"><img src="../blob/themes/images/release.png?raw=true" alt="" /></div>
+<br />
+
+Cliquez sur le lien de la dernière version, puis téléchargez le premier ZIP dans la liste en bas de page.
+
+<div align="center"><img src="../blob/themes/images/folder.png?raw=true" alt="" /></div>
+<br />
+
+Ouvrez le dossier de BakkesMod en cliquant sur "__Open BakkesMod folder__".
+
+<div align="center"><img src="../blob/themes/images/copy.png?raw=true" alt="" /></div>
+<br />
+
+Glissez le contenu du ZIP directement dans le dossier de BakkesMod.
+Il vous sera demandé de remplacer, à ce moment là vous devez accepter.<br />***Note:*** Pensez à quitter votre jeu ou à désactiver le plugin dans le Plugin Manager, si vous possédez déjà une autre version de RocketStats.
+
 # Raccourcis
 
 Pour ajouter des raccourcis clavier:
