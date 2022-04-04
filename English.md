@@ -125,10 +125,10 @@ Themes are entirely customizable. To create one you have to use the JSON format 
 
 ### Elements
 
-We allowed 3 different types of elements that you can move freely on the screen.
-- Text (with variables)
-- Shapes (i.g. rectangle, triangle, ...)
-- Images (animation support coming soon)
+We allowed 3 different types of elements that you can move freely on the screen:
+ - __Texts__ (with variables),
+ - __Shapes__ (i.g. rectangle, triangle, ...),
+ - __Images__ (animation support coming soon).
 
 ### Create a theme
 
