@@ -46,33 +46,33 @@ The menu is toggled using the RS logo visible on the left on the "**Play**" butt
 <div align="center"><img src="../blob/themes/images/INT/menu-top.png?raw=true" alt="1st part"></div>
 <br>
 
-1. By ticking this box, you will enable output files. You can use these to integrate RS data into your stream by using a third-party software (i.g. OBS).<br>***Note:*** Check the `Capture third-party overlays` box on the OBS game capture to make the RS overlay visible to your viewers.
-1. Choose how do you want to display your stats
-    - **Session**: Data will be zeroed when you start RL and the plugin is loaded
-    - **Gamemode**: Same as "**Session**" but stats are separated between each mode
-    - **Always**: Stores stats to be kept even if you close your game,
-    - **Always Gamemode**: Same as "**Always**" and "**Gamemode**" combined.
-1. Every themes are listed here, choose the one you want to display
-1. Set the position, size, tilt and transparency of the theme.<br>By clicking on the buttons, you will enable the precise mode which you can use to set the associated value pixel-perfect.
+1. By ticking this box, you will enable output files. You can use these to integrate RS data into your stream by using a third-party software (i.g. OBS).<br>***Note:*** Check the `Capture third-party overlays` box on the OBS game capture to make the RS overlay visible to your viewers,
+2. Choose how do you want to display your stats,
+    - __Session__: Data will be zeroed when you start RL and the plugin is loaded,
+    - __Gamemode__: Same as "__Session__" but stats are separated between each mode,
+    - __Always__: Stores stats to be kept even if you close your game,
+    - __Always Gamemode__: Same as "__Always__" and "__Gamemode__" combined.
+3. Every themes are listed here, choose the one you want to display,
+4. Set the position, size, tilt and transparency of the theme.<br />By clicking on the buttons, you will enable the precise mode which you can use to set the associated value pixel-perfect.
 
 ## 2nd part
 
 <div align="center"><img src="../blob/themes/images/INT/menu-bottom.png?raw=true" alt="2nd part"></div>
 <br>
 
-1. Ticking this box will enable InGame overlay.
-2. Open RocketStats folder to manage installed themes and view OBS files.
-3. Reload current theme file from disk (**A** button reloads all themes to add or delete some)
-4. Reset all saved stats
+1. Ticking this box will enable InGame overlay,
+2. Open RocketStats folder to manage installed themes and view OBS files,
+3. Reload current theme file from disk (**A** button reloads all themes to add or delete some),
+4. Reset all saved stats,
 5. Additional settings:
-    - **Show in menu**: Display overlay in a menu (when not in a match),
-    - **Show in match**: Display overlay in a match,
-    - **Enable floating point**: Display floating-point value instead of integers for the MMR, MMRChange and MMRChangeCumul,
-    - **Preview rank**: Display your current rank in ranked gamemodes
-    - **Replace MMR with MMRChange**: Replace MMR data by MMRChange on the overlay without changing the config file,
-    - **Remplace MMRChange with MMR**: Replace MMRChange data by MMR on the overlay without changing the config file.
-6. Choose files to display while updating values (untick unused files to prevent overuse of your disk)
-7. Remplace values by "**##**" if you don't want to show it (useful for Twitch predictions)
+    - __Show in menu__: Display overlay in a menu (when not in a match),
+    - __Show in match__: Display overlay in a match,
+    - __Enable floating point__: Display floating-point value instead of integers for the MMR, MMRChange and MMRChangeCumul,
+    - __Preview rank__: Display your current rank in ranked gamemodes,
+    - __Replace MMR with MMRChange__: Replace MMR data by MMRChange on the overlay without changing the config file,
+    - __Remplace MMRChange with MMR__: Replace MMRChange data by MMR on the overlay without changing the config file.
+6. Choose files to display while updating values (untick unused files to prevent overuse of your disk),
+7. Remplace values by "__##__" if you don't want to show it (useful for Twitch predictions).
 
 # Themes
 
