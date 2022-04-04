@@ -1,7 +1,7 @@
 <img src="../blob/themes/images/logo.png?raw=true" width="120" align="left" alt="RocketStats logo">
 <p align="justify">
 This plugin is made for the PC version of <a href="https://www.rocketleague.com">Rocket League</a>, and needs <a href="https://bakkesmod.com">BakkesMod</a> to work. With it, you can display your online MMR and stats on your previous matchs (i.e. win, lose, current streak), whether in-game or in a streaming software (tested on OBS). Version 4 introduces themes and the ability to customize your own overlay, by using a <a href="https://wikipedia.org/wiki/JavaScript_Object_Notation">JSON</a> file.
-<br><br>
+<br /><br />
 Come join us on our <a href="https://discord.gg/weBCBE4">Discord</a>!
 </p>
 
@@ -37,16 +37,16 @@ To add hotkeys, you need to:
 # Menu
 
 <div align="center"><img src="../blob/themes/images/INT/button.png?raw=true" alt="RocketStats Menu Icon"></div>
-<br>
+<br />
 
 The menu is toggled using the RS logo visible on the left on the "**Play**" button. You can display it while in a match by entering the RL pause menu and pressing "**Resume game**".
 
 ## 1st part
 
 <div align="center"><img src="../blob/themes/images/INT/menu-top.png?raw=true" alt="1st part"></div>
-<br>
+<br />
 
-1. By ticking this box, you will enable output files. You can use these to integrate RS data into your stream by using a third-party software (i.g. OBS).<br>***Note:*** Check the `Capture third-party overlays` box on the OBS game capture to make the RS overlay visible to your viewers,
+1. By ticking this box, you will enable output files. You can use these to integrate RS data into your stream by using a third-party software (i.g. OBS).<br />***Note:*** Check the `Capture third-party overlays` box on the OBS game capture to make the RS overlay visible to your viewers,
 2. Choose how do you want to display your stats,
     - __Session__: Data will be zeroed when you start RL and the plugin is loaded,
     - __Gamemode__: Same as "__Session__" but stats are separated between each mode,
@@ -58,7 +58,7 @@ The menu is toggled using the RS logo visible on the left on the "**Play**" butt
 ## 2nd part
 
 <div align="center"><img src="../blob/themes/images/INT/menu-bottom.png?raw=true" alt="2nd part"></div>
-<br>
+<br />
 
 1. Ticking this box will enable InGame overlay,
 2. Open RocketStats folder to manage installed themes and view OBS files,
@@ -78,7 +78,7 @@ The menu is toggled using the RS logo visible on the left on the "**Play**" butt
 
 ## Streaming Software
 
-We use OBS in this wiki but other similar software also works.<br>To display the overlay on [OBS](https://obsproject.com) with a **Game capture** source, you need to check that the `Capture third-party overlays` is ticked.
+We use OBS in this wiki but other similar software also works.<br />To display the overlay on [OBS](https://obsproject.com) with a **Game capture** source, you need to check that the `Capture third-party overlays` is ticked.
 
 You can also use the given files to create your own overlay directly into OBS.
 
@@ -134,7 +134,7 @@ We allowed 3 different types of elements that you can move freely on the screen.
 
 To create a theme, start by creating a folder in "**[RocketStats_themes](#text-sources)**". The name of that folder will be the name of the theme.
 
-In that folder, create a file called "**config.json**" which will contain everything to render the overlay correctly.<br>
+In that folder, create a file called "**config.json**" which will contain everything to render the overlay correctly.<br />
 **Note: Make sure you can see the file extensions to prevent calling the file "_config.json.txt_" instead of "_config.json_".**
 
 Example tree of a theme:
