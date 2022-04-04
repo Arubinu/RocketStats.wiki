@@ -21,14 +21,18 @@ Rejoignez-nous sur <a href="https://discord.gg/weBCBE4">Discord</a> !
 
 # Raccourcis
 
-Pour ajouter des raccourcis clavier (si vous en avez l'utilité), voici la démarche à suivre.
+Pour ajouter des raccourcis clavier:
 
-Affichez le menu BakkesMod en appuyant sur "__F2__" puis se rendre dans l'onglet "__Bindings__".
-Cliquez ensuite sur "__Add__", puis sur __None__ et appuyez sur la touche que vous souhaitez utiliser.
-
-Pour finir, double-cliquez sur la première ligne de la liste, tapez une des commandes ci-dessous, avant de cliquer deux fois sur "__Save__":
- - __Masque l'intégralité du plugin__ (bouton de menu inclus): `togglemenu rocketstats`
- - __Masque uniquement le menu__: `toggle cl_rocketstats_settings 0 1`
+- Ouvrir la fenêtre du menu de BakkesMod en appuyant sur "__F2__",
+- Allez à l'onglet "__Bindings__",
+- Cliquez sur "__Add__",
+- Cliquez sur "__None__",
+- Appuyez sur la touche du clavier que vous souhaitez utiliser,
+- Double-cliquez sur la première ligne de la liste,
+- Tapez la commande que vous souhaitez lier à cette clé,
+    - `togglemenu rocketstats`: Masque l'intégralité du plugin en jeu (bouton de menu inclus),
+    - `toggle cl_rocketstats_settings 0 1`: Masque uniquement le menu de RocketStats.
+- Cliquez sur les deux boutons "__Save__".
 
 # Menu
 
