@@ -154,41 +154,51 @@ Voici un exemple de fichier de thème vide, nous ajouterons les éléments par l
 ```
 
 Vous trouvez le nom de l'auteur du thème (vous), sa version et sa date, etc...:
- - `x` et `y`: position (réglable depuis l'interface puis, en pourcentage de __0.0__ à __1.0__ ou en calcul),
- - `width` et `height`: taille (permet d'utiliser les pourcentages sur les éléments),
- - `font`: si vous souhaitez utiliser une police d'écriture spécifique (contient le nom dans le dossier "__fonts__" ainsi que la taille de base une fois importé),
- - `scale`: zoom (réglable depuis l'interface),
- - `rotate`: inclinaison (réglable depuis l'interface),
- - `opacity`: transparence (plus ou moins visible, réglable depuis l'interface).
-
-"__elements__" quand à lui, inclura les textes, formes, et images. Ajoutez une nouvelle ligne après celle-ci pour séparer les crochets ouvrant et fermant. Vous allez maintenant pouvoir ajouter les éléments qui sont présentés ci-dessous (ceux-ci doivent être séparés par une virgule).
+ - `x`: position sur l'axe X (réglable depuis l'interface, en pourcentage de __0.0__ à __1.0__ ou en calcul)
+ - `y`: position sur l'axe Y (réglable depuis l'interface, en pourcentage de __0.0__ à __1.0__ ou en calcul),
+ - `width`: taille sur l'axe X (permet d'utiliser les pourcentages sur les éléments),
+ - `height`: taille sur l'axe Y (permet d'utiliser les pourcentages sur les éléments),
+ - `font`: si vous souhaitez utiliser une police d'écriture, format: `[{nom}, {taille}]`, le nom est le nom de la police dans le dossier "__fonts__" et la taille est la taille de base de la police (vous pouvez utiliser "__scale__" pour la changer avec des pourcentages),
+ - `scale` [0 - 10 +/- 0.001]: zoom (réglable depuis l'interface),
+ - `rotate` [-180 - 180 +/- 0.01]: inclinaison (réglable depuis l'interface),
+ - `opacity` [0 - 1 +/- 0.01]: transparence (plus ou moins visible, réglable depuis l'interface).
+ - `elements`: inclura les [éléments](#elements) du thème (ajoutez une nouvelle ligne après celle-ci pour séparer les crochets ouvrant et fermant pour y ajouter les éléments et doivent être séparés par une virgule).
 
 ### Modifier un thème
 
-#### Élements
+#### Paramètres
 
 Chaque élément a ses propres paramètres, en voici quelques-uns:
- - `visible`: permet de forcer le masquage d'un élément, en le mettant à "__false__" (__true__ ou __false__),
+ - `visible` [true|false]: permet de forcer le masquage d'un élément, en le mettant à "__false__",
  - `name`: le nom n'est pas important pour le moment, mais prévoyez de différencier vos éléments pour les versions ultérieures,
- - `value`: est souvent utilisé pour les textes, et peut inclure des variables (exemple: __{{MMR}}__),
- - `align`: prend trois valeurs pour l'alignement horizontal (__left__, __center__, __right__),
- - `valign`: prend trois valeurs pour l'alignement vertical (__top__, __middle__, __bottom__),
- - `color`: cette couleur est au format RGB ou RGBA (le canal alpha est en pourcentage de __0.0__ à __1.0__),
+ - `value`: est souvent utilisé pour les textes, et peut inclure des [variables](#text),
+ - `align` [left|center|right]: prend trois valeurs pour l'alignement horizontal,
+  - `left`: alignement à gauche (valeur par défaut),
+  - `center`: alignement à centré,
+  - `right`: alignement à droite.
+ - `valign` [top|middle|bottom]: prend trois valeurs pour l'alignement vertical,
+  - `top`: alignement en haut (valeur par défaut),
+  - `middle`: alignement centré,
+  - `bottom`: alignement en bas.
+ - `color` [rouge, vert, bleu[, alpha]]: le canal alpha est en pourcentage de __0.0__ à __1.0__,
  - `fill`: couleur de remplissage d'une forme (fonctionne de la même manière que "__color__"),
  - `stroke`: couleur du contour d'une forme (fonctionne de la même manière que "__color__", celui-ci est centré donc dépasse à l'extérieur comme à l'intérieur en fonction de l'épaisseur),
- - `rotate`: l'inclinaison s'ajoute à l'inclinaison globale (en degrés de __-180.0__ à __180.0__),
- - `opacity`: l'opacité s'ajoute à l'opacité globale, mais aussi de chaque couleur (pourcentage de __0.0__ à __1.0__),
- - `transform`: si vous souhaitez mettre votre texte en majuscule, en minuscule ou uniquement la première lettre de chaque mot (__upper__, __lower__, __capitalize__).
+ - `rotate` [-180 - 180 +/- 0.01]: l'inclinaison s'ajoute à l'inclinaison globale (en degrés),
+ - `opacity` [0 - 1 +/- 0.01]: l'opacité s'ajoute à l'opacité globale, mais aussi de chaque couleur,
+ - `transform`: transformation du texte.
+  - `upper`: converti en majuscules,
+  - `lower`: converti en minuscules,
+  - `capitalize`: première lettre de chaque mot en majuscule, le reste en minuscules.
 
 Certains paramètres acceptent les calculs (pour vous permettre de jouer avec les pourcentages).
 
 Les principaux paramètres qui acceptent les calculs sont (ce sont tous des entiers):
-  - `x`: position horizontale
-  - `y`: position verticale
-  - `width`: principalement utilisé pour le rectangle
-  - `height`: principalement utilisé pour le rectangle
-  - `x[0-9]` et `y[0-9]`: utilisé par exemple pour un triangle (__x1__, __y1__, __x2__, __y2__, etc...)
-  - `radius`: ces pourcentages sont basés sur la largeur
+ - `x`: position horizontale,
+ - `y`: position verticale,
+ - `width`: principalement utilisé pour le rectangle,
+ - `height`: principalement utilisé pour le rectangle,
+ - `x[0-9]` et `y[0-9]`: utilisé par exemple pour un triangle (__x1__, __y1__, __x2__, __y2__, etc...),
+ - `radius`: ces pourcentages sont basés sur la largeur.
 
 Donc soit ils sont présentés directement avec un entier, soit ils sont entourés de guillemets (ce qui est utilisé pour les chaînes de caractères), prenez exemple sur les éléments ci-dessous.
 
