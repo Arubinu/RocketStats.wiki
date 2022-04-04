@@ -81,7 +81,7 @@ Le menu s'affiche et se masque en cliquant sur le logo de RocketStats visible à
 ## Logiciel de stream
 
 Nous utiliseront ici OBS mais certains logiciels sont similaires.
-Pour afficher l'overlay en jeu sur [OBS](https://obsproject.com) lors de l'utilisation d'une source de "__Capture de jeu__", pensez à cocher "__Capturer les surcouches tierces__".
+Pour afficher l'overlay en jeu sur [OBS](https://obsproject.com) lors de l'utilisation d'une source de "__Capture de jeu__", pensez à cocher `Capturer les surcouches tierces`.
 
 Dans le cas contraire vous pourrez choisir d'en avoir un pour vous in-game, et un autre sur OBS pour vos spectateurs.
 
