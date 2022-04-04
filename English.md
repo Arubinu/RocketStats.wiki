@@ -85,8 +85,8 @@ You can also use the given files to create your own overlay directly into OBS.
 ### Methods
 
 Here is 2 examples of OBS overlays to get you started :
- - __[Overlay4RocketStats](https://github.com/Arubinu/Overlay4RocketStats)__: Theme based on a __Browser__ source
- - __[Video by Rimey](https://drive.google.com/file/d/15ye_Iq-1lK_dkQKQvk_Ia5EwbTNEiViG/view?usp=sharing)__: Steps to use this overlay follows. Font used is [Azonix Regular](https://www.dafont.com/azonix.font). Video by [Rimey](https://twitter.com/Rimey_).
+- __[Overlay4RocketStats](https://github.com/Arubinu/Overlay4RocketStats)__: Theme based on a __Browser__ source
+- __[Video by Rimey](https://drive.google.com/file/d/15ye_Iq-1lK_dkQKQvk_Ia5EwbTNEiViG/view?usp=sharing)__: Steps to use this overlay follows. Font used is [Azonix Regular](https://www.dafont.com/azonix.font). Video by [Rimey](https://twitter.com/Rimey_).
 
 ### Design
 
@@ -126,9 +126,9 @@ Themes are entirely customizable. To create one you have to use the JSON format 
 ### Elements
 
 We allowed 3 different types of elements that you can move freely on the screen:
- - __Texts__ (with variables),
- - __Shapes__ (i.g. rectangle, triangle, ...),
- - __Images__ (animation support coming soon).
+- __Texts__ (with variables),
+- __Shapes__ (i.g. rectangle, triangle, ...),
+- __Images__ (animation support coming soon).
 
 ### Create a theme
 
@@ -181,41 +181,41 @@ Every numerical field can be modified in the RocketStats menu.
 #### Parameters
 
 Each element is made up of several parameters:
- - `visible` [true|false]: element will be displayed,
- - `name`: may be used in future versions (so specify it as a precaution),
- - `value`: text parameter, can include [variables](#text),
- - `align` [left|center|right]: horizontal alignment,
- - `valign` [top|middle|bottom]: horizontal alignment,
- - `color` [red, green, blue[, alpha]]: alpha channel is a percentage between __0.0__ and __1.0__,
- - `fill`: fill color of a shape (same format as "__color__"),
- - `stroke`: outline color of a shape (same format as "__color__", it is centered so protrudes outside as well as inside depending on the thickness),
- - `rotate` [-180 - 180 +/- 0.01]: rotation of the element (in degrees),
- - `opacity` [0 - 1 +/- 0.01]: global opacity of the element, but also of each color,
- - `transform` [upper|lower|capitalize]: text transformation.
-  - `upper`: convert to uppercase,
-  - `lower`: convert to lowercase,
-  - `capitalize`: 1st letter uppercase for every word, rest is lowercase.
+- `visible` [true|false]: element will be displayed,
+- `name`: may be used in future versions (so specify it as a precaution),
+- `value`: text parameter, can include [variables](#text),
+- `align` [left|center|right]: horizontal alignment,
+- `valign` [top|middle|bottom]: horizontal alignment,
+- `color` [red, green, blue[, alpha]]: alpha channel is a percentage between __0.0__ and __1.0__,
+- `fill`: fill color of a shape (same format as "__color__"),
+- `stroke`: outline color of a shape (same format as "__color__", it is centered so protrudes outside as well as inside depending on the thickness),
+- `rotate` [-180 - 180 +/- 0.01]: rotation of the element (in degrees),
+- `opacity` [0 - 1 +/- 0.01]: global opacity of the element, but also of each color,
+- `transform` [upper|lower|capitalize]: text transformation.
+    - `upper`: convert to uppercase,
+    - `lower`: convert to lowercase,
+    - `capitalize`: 1st letter uppercase for every word, rest is lowercase.
 
 #### Text
 
 To use variables in text elements, you need to enclose the variable name with double curly brackets (i.g. for mmr variable: `"MMR: {{MMR}}"` will display `MMR: 1000` if you have 1000 MMR)
 
 Available variables:
- - `GameMode`: current gamemode (__Duel__, __Chaos__, ...),
- - `Rank`: current rank (__Gold III__, __Champion II__, etc),
- - `Div`: current rank division (__Div. 4__, __Div. 1__),
- - `MMR`: MMR in current gamemode,
- - `MMRChange`: last change in your MMR (delta for 1 match),
- - `MMRCumulChange`: total change in your MMR (delta for whole session),
- - `Win`: number of matches won,
- - `Loss`: number of matches lost,
- - `Streak`: curent streak,
- - `Demolition`: demos count,
- - `DemolitionsCumul`: demos count in current session,
- - `DemolitionsMatch`: demos count in current match (regardless of player),
- - `Death`: death count,
- - `DeathCumul`: death count in current session,
- - `DeathMatch`: death count in current match (regardless of player).
+- `GameMode`: current gamemode (__Duel__, __Chaos__, ...),
+- `Rank`: current rank (__Gold III__, __Champion II__, etc),
+- `Div`: current rank division (__Div. 4__, __Div. 1__),
+- `MMR`: MMR in current gamemode,
+- `MMRChange`: last change in your MMR (delta for 1 match),
+- `MMRCumulChange`: total change in your MMR (delta for whole session),
+- `Win`: number of matches won,
+- `Loss`: number of matches lost,
+- `Streak`: curent streak,
+- `Demolition`: demos count,
+- `DemolitionsCumul`: demos count in current session,
+- `DemolitionsMatch`: demos count in current match (regardless of player),
+- `Death`: death count,
+- `DeathCumul`: death count in current session,
+- `DeathMatch`: death count in current match (regardless of player).
 
 Text element example:
 
