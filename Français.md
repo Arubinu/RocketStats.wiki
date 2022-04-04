@@ -121,9 +121,16 @@ Ces pages HTML changeront automatiquement l'image en fonction des fichiers texte
 
 ## En jeu
 
-Abordons maintenant les thèmes en jeu, qui sont entièrement modifiable (en plus des réglages du menu). Toutes les données du thème sont fournies au plugin par un fichier JSON (qui est un simple fichier texte structuré).
+Abordons maintenant les thèmes en jeu, qui sont entièrement modifiable (en plus des réglages du menu).
 
-Vous avez trois types d'éléments que vous pouvez modeler, des textes (avec variables), des formes (rectangle, triangle, etc...), et des images (prochainement animées).
+Toutes les données du thème sont fournies au plugin par un fichier JSON (qui est un simple fichier texte structuré).
+
+### Elements
+
+Nous avons autorisé 3 types d'éléments différents que vous pouvez déplacer librement sur l'écran:
+ - __Textes__ (avec variables),
+ - __Formes__ (ex: rectangle, triangle, ...),
+ - __Images__ (animations prochainement supportés).
 
 ### Créer un thème
 
