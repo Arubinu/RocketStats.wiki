@@ -23,16 +23,16 @@ Come join us on our <a href="https://discord.gg/weBCBE4">Discord</a>!
 
 To add hotkeys, you need to:
 
-- Open the BakkesMod settings window by pressing "__F2__"
-- Go to "__Bindings__"
-- Click on "__Add__"
-- Click on "__None__"
-- Press the key on your keyboard that you want to bind
-- Double click on the first line of the list
-- Type the command that you want to bind to that key
-    - `togglemenu rocketstats`: hide IG overlay completely (with menu button)
-    - `toggle cl_rocketstats_settings 0 1`: hide RS menu only
-- Double click on "__Save__"
+- Open the BakkesMod settings window by pressing "__F2__",
+- Go to "__Bindings__",
+- Click on "__Add__",
+- Click on "__None__",
+- Press the key on your keyboard that you want to bind,
+- Double click on the first line of the list,
+- Type the command that you want to bind to that key,
+    - `togglemenu rocketstats`: hide IG overlay completely (with menu button),
+    - `toggle cl_rocketstats_settings 0 1`: hide RS menu only.
+- Double click on "__Save__".
 
 # Menu
 
