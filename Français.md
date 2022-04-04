@@ -26,7 +26,11 @@ Rejoignez-nous sur <a href="https://discord.gg/weBCBE4">Discord</a> !
 <div align="center"><img src="../blob/themes/images/install.png?raw=true" alt="" /></div>
 <br />
 
-Cliquez simplement sur le bouton "__Install with BakkesMod__" de la page RocketStats du site de BakkesMod.
+Cliquez simplement sur le bouton "__Install with BakkesMod__" de la page RocketStats du site de BakkesMod.<br />Si une demande de confirmation apparait, confirmez-la.
+
+Une fenêtre noir s'ouvrira ensuite et procèdera à l'installation du plugin RocketStats. Vous pouvez la fermer une fois le processus terminé et profiter du plugin sans relancer votre jeu.
+
+***Note:*** Pour que la procédure d'installation se passe comme expliqué ci-dessus, assurez-vous que BakkesMod est lancé.
 
 ## GitHub
 
