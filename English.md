@@ -91,6 +91,7 @@ Here is 2 examples of OBS overlays to get you started :
 ### Video
 
 <div align="center"><img src="../blob/themes/images/designbyrimey.png?raw=true" alt="Preview overlay by Rimey_"></div>
+<br />
 
 To add Rimey's video, you will have to download the video (linked above), add a "**Media**" source (select the downloaded video on your computer) and check the "**Local file**" box.
 If this isn't the case, tick the box to loop the video.
@@ -98,6 +99,7 @@ If this isn't the case, tick the box to loop the video.
 ### Text
 
 <div align="center"><img src="../blob/themes/images/files.png?raw=true" alt="RocketStats files"></div>
+<br />
 
 Now you need to add a "**Text**" source and tick the first box "**Read from file**" to select a RocketStats generated file. You can simply Drag and Drop the files from your explorer to your OBS scene to add them.
 
@@ -109,6 +111,7 @@ To change the pont of the text sources, search for "**font**" in the Windows sea
 ### Images
 
 <div align="center"><img src="../blob/themes/images/rank.png?raw=true" alt="Images"></div>
+<br />
 
 2 HTML files are available to use with a **Browser** source in OBS to display your rank and boost status (you can also drag & drop them just like **Text** sources). [See above](#text-sources) for location.
 
@@ -163,22 +166,21 @@ Here is an example of a JSON theme file (config.json):
 ```
 
 Every numerical field can be modified in the RocketStats menu.
-- `x`: base position on the X axis (adjustable from the interface, in percentage from __0.0__ to __1.0__ or in calculation)
-- `y`: base position on the Y axis (adjustable from the interface, in percentage from __0.0__ to __1.0__ or in calculation)
-- `width`: overlay width (mandatory to use percentages)
-- `height`: overlay height (mandatory to use percentages)
-- `font`: if you want to use a specific font, format: `[{name}, {size}]`, name is the font name in the "__fonts__" folder and size is the base font size (can be changed with the scale factor)
-- `scale` [0 - 10 +/- 0.001]: base scale
-- `rotate` [-180 - 180 +/- 0.01]: base rotation
-- `opacity` [0 - 1 +/- 0.01]: alpha value (transparency, adjustable from the interface)
+- `x`: base position on the X axis (adjustable from the interface, in percentage from __0.0__ to __1.0__ or in calculation),
+- `y`: base position on the Y axis (adjustable from the interface, in percentage from __0.0__ to __1.0__ or in calculation),
+- `width`: overlay width (mandatory to use percentages),
+- `height`: overlay height (mandatory to use percentages),
+- `font`: if you want to use a specific font, format: `[{name}, {size}]`, name is the font name in the "__fonts__" folder and size is the base font size (can be changed with the scale factor),
+- `scale` [0 - 10 +/- 0.001]: base scale,
+- `rotate` [-180 - 180 +/- 0.01]: base rotation,
+- `opacity` [0 - 1 +/- 0.01]: alpha value (transparency, adjustable from the interface),
 - `elements`: is a list that will contain every [element](#elements) in your theme (add a new line after this to separate the opening and closing brackets to add the elements to it and must be separated by a comma).
 
 ### Edit a theme
 
 #### Parameters
 
-Each element is made up of several parameters.
-
+Each element is made up of several parameters:
  - `visible` [true|false]: element will be displayed,
  - `name`: may be used in future versions (so specify it as a precaution),
  - `value`: text parameter, can include [variables](#text),
