@@ -172,6 +172,19 @@ Nous avons autorisé 3 types d'éléments différents que vous pouvez déplacer 
 - __Formes__ (ex: rectangle, triangle, ...),
 - __Images__ (animations prochainement supportés).
 
+### Thèmes supplémentaires
+
+Vous pouvez ajouter plusieurs thèmes à RocketStats dès à présent:
+- Rendez-vous à cette adresse: [[https://github.com/Arubinu/RocketStats_themes]],
+- Cliquez sur le bouton vert "__Code__" puis sur "Download ZIP",
+- Dans le menu RocketStats dans Rocket League, cliquez sur le bouton "__Ouvrir le dossier__",
+- Ouvrez le dossier "__RocketStats_themes__",
+- Ouvrez parallèlement le ZIP précédemment téléchargé,
+- Prenez tous les dossiers contenu dans le ZIP (tel que Marker),
+- Glissez-les dans le dossier "__RocketStats_themes__".
+
+Pour que les thèmes s'affichent dans la liste du menu de RocketStats (s'il est déjà lancé), cliquez sur le bouton "__A__" et consultez la liste des thèmes.
+
 ### Créer un thème
 
 Pour créer un thème, commencez par créer un dossier dans "__[RocketStats_themes](#informations)__" avec le nom que vous souhaitez. Dans ce dossier, créer un fichier texte nommé "__config.json__" (si vous n'affichez pas les extensions, affichez-les pour vérifier que le fichier ne s'appel pas "__config.json.txt__") qui contiendra toutes les données et éléments du thème.
