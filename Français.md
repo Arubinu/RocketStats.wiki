@@ -34,21 +34,29 @@ Une fenêtre noir s'ouvrira ensuite et procèdera à l'installation du plugin Ro
 
 ## GitHub
 
+### Télécharger le plugin
+
 <div align="center"><img src="../blob/themes/images/release.png?raw=true" alt="" /></div>
 <br />
 
-Cliquez sur le lien de la dernière version, puis téléchargez le premier ZIP dans la liste en bas de page.
+Sur la page principale du projet clique sur le lien indiqué par la flèche rouge, ou [cliquez sur ce lien](https://github.com/Arubinu/RocketStats/releases/latest).<br />
+Cliquez ensuite sur le lien du premier ZIP (qui se nomme `RocketStats_v4....zip`) dans la liste en bas de page pour le télécharger.
+
+### Ouvrir le dossier de BakkesMod
 
 <div align="center"><img src="../blob/themes/images/folder.png?raw=true" alt="" /></div>
 <br />
 
-Ouvrez le dossier de BakkesMod en cliquant sur "__Open BakkesMod folder__".
+Ouvrez l'application BakkesMod installé sur votre ordinateur (une fois lancé il se trouve à droite dans la barre Windows).<br />Ouvrez ensuite le dossier de BakkesMod en cliquant sur "__Open BakkesMod folder__".
+
+### Installer le plugin
 
 <div align="center"><img src="../blob/themes/images/copy.png?raw=true" alt="" /></div>
 <br />
 
-Glissez le contenu du ZIP directement dans le dossier de BakkesMod.
-Il vous sera demandé de remplacer, à ce moment là vous devez accepter.<br />***Note:*** Pensez à quitter votre jeu ou à désactiver le plugin dans le Plugin Manager, si vous possédez déjà une autre version de RocketStats.
+Ouvrez le ZIP précédemment téléchargé, sélectionnez les dossiers `data` et `plugins` puis glissez-les directement dans le dossier de BakkesMod.
+
+Il vous sera peut-être demandé de remplacer, à ce moment là vous devez accepter.<br />***Note:*** Pensez à quitter votre jeu ou à désactiver le plugin dans le Plugin Manager, si vous possédez déjà une autre version de RocketStats.
 
 # Raccourcis
 
