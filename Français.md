@@ -19,7 +19,7 @@ Rejoignez-nous sur <a href="https://discord.gg/weBCBE4">Discord</a> !
   </tr>
 </table>
 
-<div align="right">══════════&gt;<br />══════════&gt;<br />══════════&gt;<br />Consultez le menu de droite (ou en bas de page sur mobile) pour vous rendre à la partie qui vous intéresse.</div>
+<div align="right">⟹<br />⟹<br />⟹<br />Consultez le menu de droite (ou en bas de page sur mobile) pour vous rendre à la partie qui vous intéresse.</div>
 
 # Installation
 
