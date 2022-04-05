@@ -41,7 +41,7 @@ Une fenêtre noir s'ouvrira ensuite et procèdera à l'installation du plugin Ro
 <br />
 
 Sur la page principale du projet clique sur le lien indiqué par la flèche rouge, ou [cliquez sur ce lien](https://github.com/Arubinu/RocketStats/releases/latest).<br />
-Cliquez ensuite sur le lien du premier ZIP (qui se nomme `RocketStats_v4....zip`) dans la liste en bas de page pour le télécharger.
+Cliquez ensuite sur le lien du premier ZIP (qui se nomme `RocketStats_v4.[...].zip`) dans la liste en bas de page pour le télécharger.
 
 ### Ouvrir le dossier de BakkesMod
 
