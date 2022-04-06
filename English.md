@@ -218,7 +218,6 @@ Available variables:
 - `DeathMatch`: death count in current match (regardless of player).
 
 Text element example:
-
 ```json
 {
 	"name": "mmr",
@@ -266,11 +265,11 @@ Cependant, il accepte également "__{{Rank}}__" qui remplacera cet élément par
 
 À noter que vous pouvez modifier la couleur de l'image avec "__color__".
 
-#### Ligne
+#### Line
 
-Les lignes fonctionnent en précisant le point de départ et le point final d'une ligne.
+To create a line, you need to specify the start point and the end point.
 
-Les paramètres "__x1__" et"__y1__" placent le premier point en largeur et en hauteur, "__x2__" et "__y2__" permet de faire la même chose avec le deuxième point.
+The "__x1__" and "__y1__" coordinates specify the start point and the "__x2__" and "__y2__" coordinates specify the end point.
 
 ```json
 {
@@ -287,7 +286,7 @@ Les paramètres "__x1__" et"__y1__" placent le premier point en largeur et en ha
 
 #### Triangle
 
-Semblables aux lignes, les triangles sont constitués de points, mais cette fois il y en a trois.
+Just like lines, triangles need points to be drawn, but 3 instead of only 2.
 
 ```json
 {
@@ -306,7 +305,7 @@ Semblables aux lignes, les triangles sont constitués de points, mais cette fois
 
 #### Rectangle
 
-Dans cet exemple, le rectangle prendra toute la taille spécifiée pour le thème. Le paramètre "__rounding__" applique un arrondi sur les coins du rectangle.
+In this example, the recatngle will fit the whole screen specified for that theme. The "__rounding__" parameter rounds the corners of the rectangle.
 
 ```json
 {
@@ -322,9 +321,9 @@ Dans cet exemple, le rectangle prendra toute la taille spécifiée pour le thèm
 }
 ```
 
-#### Cercle
+#### Circle
 
-Les cercles sont particuliers car ils ont des arrêtes, ce qui permet de faire par exemple des octogones. La position est bien entendu le centre du cercle.
+Circles are a bit particular because they have segments, which can allow you to make an octogone for example. The "__position__" paramteter refers to the center of the circle.
 
 ```json
 {
@@ -339,9 +338,9 @@ Les cercles sont particuliers car ils ont des arrêtes, ce qui permet de faire p
 }
 ```
 
-#### Camembert
+#### Pie Chart
 
-Les camemberts vous permettent de créer un cercle inachevé avec des valeurs en degrés (__angle-min__ et __angle-max__). Le reste reprend le même fonctionnement que les cercles.
+Pie charts allows you to create an unfinished circle at a specified angle in degrees (__angle-min__ et __angle-max__). The other parameters are the same as for the circle.
 
 ```json
 {
@@ -358,8 +357,8 @@ Les camemberts vous permettent de créer un cercle inachevé avec des valeurs en
 }
 ```
 
-### Quoi d'autre
+### What else
 
-Il y a quelques paramètres supplémentaires qui peuvent être utilisés dans certains cas:
- - `sign`: prend comme valeur le nom d'une variable (sans les accolades) et permet d'ajouter le signe positif sur la variable spécifiée,
- - `chameleon`: identique à "__sign__", celui-ci passera du vert au rouge si la variable est positive ou négative.
+There are some other parameters which can be used in some cases:
+- `sign`: takes as a value the name of a variable (without the curly brackets) and allows you to add the positive sign on the specified variable.
+- `chameleon`: same as "__sign__", this one will go from green to red if the variable is positive or negative.
