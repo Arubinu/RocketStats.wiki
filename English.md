@@ -1,6 +1,6 @@
 <img src="../blob/themes/images/logo.png?raw=true" width="120" align="left" alt="RocketStats logo">
 <p align="justify">
-This plugin is made for the PC version of <a href="https://www.rocketleague.com">Rocket League</a>, and needs <a href="https://bakkesmod.com">BakkesMod</a> to work. With it, you can display your online MMR and stats on your previous matchs (i.e. win, lose, current streak), whether in-game or in a streaming software (tested on OBS). Version 4 introduces themes and the ability to customize your own overlay, by using a <a href="https://wikipedia.org/wiki/JavaScript_Object_Notation">JSON</a> file.
+This plugin is made for the PC version of <a href="https://www.rocketleague.com">Rocket League</a>, and needs <a href="https://bakkesmod.com">BakkesMod</a> to work. With it you can display your online MMR and stats on your previous matches (i.e. win, lose, current streak), whether in-game or in a streaming software (tested on OBS). Version 4 introduces themes and the ability to customize your own overlay, by using a <a href="https://wikipedia.org/wiki/JavaScript_Object_Notation">JSON</a> file.
 <br /><br />
 Come join us on our <a href="https://discord.gg/weBCBE4">Discord</a>!
 </p>
@@ -18,6 +18,48 @@ Come join us on our <a href="https://discord.gg/weBCBE4">Discord</a>!
     <td><a href="https://github.com/Arubinu/RocketStats/releases">Download with GitHub</a></td>
   </tr>
 </table>
+
+# Installation
+
+## BakkesMod
+
+<div align="center"><img src="../blob/themes/images/install.png?raw=true" alt="" /></div>
+<br />
+
+Go to the BakkesMod page of the plugin by clicking on [this link](https://bakkesplugins.com/plugins/view/30).
+
+Click on the "__Install with Bakkesmod__" button. You may have a confirmation dialog that pops up, you can accept it.
+
+A terminal should open to install the plugin. Follow the instructions on the terminal to complete installation.
+
+## GitHub
+
+### Download the plugin
+
+<div align="center"><img src="../blob/themes/images/release.png?raw=true" alt="" /></div>
+<br />
+
+On the main page of the project, click on the latest release in the side panel.
+
+After that, click on the ZIP file to download it (the file should be named `RocketStats v[...].zip` and at the bottom of the page).
+
+### Open BakkesMod folder
+
+<div align="center"><img src="../blob/themes/images/folder.png?raw=true" alt="" /></div>
+<br />
+
+Open the BakkesMod folder by clicking on "__Open BakkesMod folder__" in the injector. Default path is
+
+`%appdata%/bakkesmod/bakkesmod`
+
+### Install plugin
+
+<div align="center"><img src="../blob/themes/images/copy.png?raw=true" alt="" /></div>
+<br />
+
+Extract the ZIP file downloaded from GitHub in that folder (you may have a prompt with folder conflicts, just accept them).
+
+***Note:*** Make sure that your game is closed or that RocketStats isn't already loaded in the BakkesMod plugin manager (in Rocket League: F2 > Plugins > Plugin Manager).
 
 # Shortcuts
 
