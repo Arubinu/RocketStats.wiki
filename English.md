@@ -290,7 +290,7 @@ Images are loaded from the "__images__" folder in the theme folder:
 }
 ```
 
-Cependant, il accepte également "__{{Rank}}__" qui remplacera cet élément par l'image correspondant à votre rang:
+You can also specify the "__{{Rank}}__" value for the "__file__" parameter which will be replaced by the rank icon
 
 ```json
 {
@@ -305,7 +305,7 @@ Cependant, il accepte également "__{{Rank}}__" qui remplacera cet élément par
 }
 ```
 
-À noter que vous pouvez modifier la couleur de l'image avec "__color__".
+Note that you can change the image color with the "__color__" parameter.
 
 #### Line
 
