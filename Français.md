@@ -130,7 +130,7 @@ Dans le cas contraire vous pourrez choisir d'en avoir un pour vous in-game, et u
 ### Méthodes
 
 Le design présent sur OBS est à votre convenance, mais nous vous proposons deux solutions:
-- __[Overlay4RocketStats](https://github.com/Arubinu/Overlay4RocketStats)__: Vous propose un système de thèmes à partir d'une source de __Navigateur__,
+- __[RocketStats_overlay](https://github.com/Arubinu/RocketStats_overlay)__: Vous propose un système de thèmes à partir d'une source de __Navigateur__,
 - __[Vidéo par Rimey](https://drive.google.com/file/d/15ye_Iq-1lK_dkQKQvk_Ia5EwbTNEiViG/view?usp=sharing)__: Vous devrez suivre les étapes dans ce cas. La police utilisée [Azonix Regular](https://www.dafont.com/azonix.font). Vidéo par [Rimey](https://twitter.com/Rimey_).
 
 ### Design
