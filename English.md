@@ -1,4 +1,4 @@
-<img src="../blob/themes/images/logo.png?raw=true" width="120" align="left" alt="RocketStats logo">
+<img src="../blob/master/images/logo.png?raw=true" width="120" align="left" alt="RocketStats logo">
 <p align="justify">
 This plugin is made for the PC version of <a href="https://www.rocketleague.com">Rocket League</a>, and needs <a href="https://bakkesmod.com">BakkesMod</a> to work. With it you can display your online MMR and stats on your previous matches (i.e. win, lose, current streak), whether in-game or in a streaming software (tested on OBS). Version 4 introduces themes and the ability to customize your own overlay, by using a <a href="https://wikipedia.org/wiki/JavaScript_Object_Notation">JSON</a> file.
 <br /><br />
@@ -25,7 +25,7 @@ Come join us on our <a href="https://discord.gg/weBCBE4">Discord</a>!
 
 ## BakkesMod
 
-<div align="center"><img src="../blob/themes/images/install.png?raw=true" alt="" /></div>
+<div align="center"><img src="../blob/master/images/install.png?raw=true" alt="" /></div>
 <br />
 
 Go to the BakkesMod page of the plugin by clicking on [this link](https://bakkesplugins.com/plugins/view/30).
@@ -38,7 +38,7 @@ A terminal should open to install the plugin. Follow the instructions on the ter
 
 ### Download the plugin
 
-<div align="center"><img src="../blob/themes/images/release.png?raw=true" alt="" /></div>
+<div align="center"><img src="../blob/master/images/release.png?raw=true" alt="" /></div>
 <br />
 
 On the main page of the project, click on the latest release in the side panel.
@@ -47,7 +47,7 @@ After that, click on the ZIP file to download it (the file should be named `Rock
 
 ### Open BakkesMod folder
 
-<div align="center"><img src="../blob/themes/images/folder.png?raw=true" alt="" /></div>
+<div align="center"><img src="../blob/master/images/folder.png?raw=true" alt="" /></div>
 <br />
 
 Open the BakkesMod folder by clicking on "__Open BakkesMod folder__" in the injector. Default path is
@@ -56,7 +56,7 @@ Open the BakkesMod folder by clicking on "__Open BakkesMod folder__" in the inje
 
 ### Install plugin
 
-<div align="center"><img src="../blob/themes/images/copy.png?raw=true" alt="" /></div>
+<div align="center"><img src="../blob/master/images/copy.png?raw=true" alt="" /></div>
 <br />
 
 Extract the ZIP file downloaded from GitHub in that folder (you may have a prompt with folder conflicts, just accept them).
@@ -80,14 +80,14 @@ To add hotkeys, you need to:
 
 # Menu
 
-<div align="center"><img src="../blob/themes/images/INT/button.png?raw=true" alt="RocketStats Menu Icon"></div>
+<div align="center"><img src="../blob/master/images/INT/button.png?raw=true" alt="RocketStats Menu Icon"></div>
 <br />
 
 The menu is toggled using the RS logo visible on the left on the "__Play__" button. You can display it while in a match by entering the RL pause menu and pressing "__Resume game__".
 
 ## 1st part
 
-<div align="center"><img src="../blob/themes/images/INT/menu-top.png?raw=true" alt="1st part"></div>
+<div align="center"><img src="../blob/master/images/INT/menu-top.png?raw=true" alt="1st part"></div>
 <br />
 
 1. By ticking this box, you will enable output files. You can use these to integrate RS data into your stream by using a third-party software (i.g. OBS).<br />***Note:*** Check the `Capture third-party overlays` box on the OBS game capture to make the RS overlay visible to your viewers,
@@ -101,7 +101,7 @@ The menu is toggled using the RS logo visible on the left on the "__Play__" butt
 
 ## 2nd part
 
-<div align="center"><img src="../blob/themes/images/INT/menu-bottom.png?raw=true" alt="2nd part"></div>
+<div align="center"><img src="../blob/master/images/INT/menu-bottom.png?raw=true" alt="2nd part"></div>
 <br />
 
 1. Ticking this box will enable InGame overlay,
@@ -134,7 +134,7 @@ Here is 2 examples of OBS overlays to get you started :
 
 ### Design
 
-<div align="center"><img src="../blob/themes/images/designbyrimey.png?raw=true" alt="Preview overlay by Rimey_"></div>
+<div align="center"><img src="../blob/master/images/designbyrimey.png?raw=true" alt="Preview overlay by Rimey_"></div>
 <br />
 
 To add Rimey's video, you will have to download the video (linked above), add a "__Media__" source (select the downloaded video on your computer) and check the "__Local file__" box.
@@ -142,7 +142,7 @@ If this isn't the case, tick the box to loop the video.
 
 ### Informations
 
-<div align="center"><img src="../blob/themes/images/files.png?raw=true" alt="RocketStats files"></div>
+<div align="center"><img src="../blob/master/images/files.png?raw=true" alt="RocketStats files"></div>
 <br />
 
 Now you need to add a "__Text__" source and tick the first box "__Read from file__" to select a RocketStats generated file. You can simply Drag and Drop the files from your explorer to your OBS scene to add them.
@@ -154,7 +154,7 @@ To change the pont of the text sources, search for "__font__" in the Windows sea
 
 ### Images
 
-<div align="center"><img src="../blob/themes/images/rank.png?raw=true" alt="Images"></div>
+<div align="center"><img src="../blob/master/images/rank.png?raw=true" alt="Images"></div>
 <br />
 
 2 HTML files are available to use with a __Browser__ source in OBS to display your rank and boost status (you can also drag & drop them just like __Text__ sources). [See above](#text-sources) for location.
