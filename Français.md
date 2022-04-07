@@ -1,4 +1,4 @@
-<img src="../blob/themes/images/logo.png?raw=true" width="120" align="left" alt="" />
+<img src="../blob/master/images/logo.png?raw=true" width="120" align="left" alt="" />
 <p align="justify">
 Ce plugin est à destination de la version PC de <a href="https://www.rocketleague.com">RocketLeague</a>, et requière <a href="https://bakkesmod.com">BakkesMod</a> pour fonctionner. Affichez par exemple votre MMR et vos parties gagnées, que ce soit en jeu ou sur un logiciel de streaming (grâce aux fichiers générés). La version 4 introduit les thèmes et la possibilité d'en créer de A à Z, uniquement à l'aide d'un fichier <a href="https://wikipedia.org/wiki/JavaScript_Object_Notation">JSON</a>.
 <br /><br />
@@ -25,7 +25,7 @@ Rejoignez-nous sur <a href="https://discord.gg/weBCBE4">Discord</a> !
 
 ## BakkesMod
 
-<div align="center"><img src="../blob/themes/images/install.png?raw=true" alt="" /></div>
+<div align="center"><img src="../blob/master/images/install.png?raw=true" alt="" /></div>
 <br />
 
 Rendez-vous sur la page BakkesMod du plugin RocketStats en [cliquant sur ce lien](https://bakkesplugins.com/plugins/view/30).<br />
@@ -39,7 +39,7 @@ Une fenêtre noir s'ouvrira ensuite et procèdera à l'installation du plugin Ro
 
 ### Télécharger le plugin
 
-<div align="center"><img src="../blob/themes/images/release.png?raw=true" alt="" /></div>
+<div align="center"><img src="../blob/master/images/release.png?raw=true" alt="" /></div>
 <br />
 
 Sur la page principale du projet clique sur le lien indiqué par la flèche rouge, ou [cliquez sur ce lien](https://github.com/Arubinu/RocketStats/releases/latest).<br />
@@ -47,14 +47,14 @@ Cliquez ensuite sur le lien du premier ZIP (qui se nomme `RocketStats_v4.[...].z
 
 ### Ouvrir le dossier de BakkesMod
 
-<div align="center"><img src="../blob/themes/images/folder.png?raw=true" alt="" /></div>
+<div align="center"><img src="../blob/master/images/folder.png?raw=true" alt="" /></div>
 <br />
 
 Ouvrez l'application BakkesMod installé sur votre ordinateur (une fois lancé il se trouve à droite dans la barre Windows).<br />Ouvrez ensuite le dossier de BakkesMod en cliquant sur "__Open BakkesMod folder__".
 
 ### Installer le plugin
 
-<div align="center"><img src="../blob/themes/images/copy.png?raw=true" alt="" /></div>
+<div align="center"><img src="../blob/master/images/copy.png?raw=true" alt="" /></div>
 <br />
 
 Ouvrez le ZIP précédemment téléchargé, sélectionnez les dossiers `data` et `plugins` puis glissez-les directement dans le dossier de BakkesMod.<br />Il vous sera peut-être demandé de remplacer, à ce moment là vous devez accepter.
@@ -80,14 +80,14 @@ Pour ajouter des raccourcis clavier:
 
 ## Accéder au menu
 
-<div align="center"><img src="../blob/themes/images/FRA/button.png?raw=true" alt="" /></div>
+<div align="center"><img src="../blob/master/images/FRA/button.png?raw=true" alt="" /></div>
 <br />
 
 Le menu s'affiche et se masque en cliquant sur le logo de RocketStats visible à gauche du bouton "__Jouer__". Il est tout à fait possible de l'afficher pendant une partie en affichant le menu pause et cliquant sur le bouton "__Reprendre la partie__".
 
 ## Première partie
 
-<div align="center"><img src="../blob/themes/images/FRA/menu-top.png?raw=true" alt="" /></div>
+<div align="center"><img src="../blob/master/images/FRA/menu-top.png?raw=true" alt="" /></div>
 <br />
 
 1. En cochant cette case, vous activez l'écriture des fichiers, vous permettant d'afficher les données de l'overlay dans une application tierce.<br />***Note:*** Pensez à cocher la case `Capturer les surcouches tierces` sur la capture de jeu OBS, pour que RocketStats soit visible aux spectateurs.
@@ -101,7 +101,7 @@ Le menu s'affiche et se masque en cliquant sur le logo de RocketStats visible à
 
 ## Deuxième partie
 
-<div align="center"><img src="../blob/themes/images/FRA/menu-bottom.png?raw=true" alt="" /></div>
+<div align="center"><img src="../blob/master/images/FRA/menu-bottom.png?raw=true" alt="" /></div>
 <br />
 
 1. En cochant cette case, vous activez l'overlay in-game, ce bouton n'interfère pas avec l'écriture des fichiers,
@@ -135,7 +135,7 @@ Le design présent sur OBS est à votre convenance, mais nous vous proposons deu
 
 ### Design
 
-<div align="center"><img src="../blob/themes/images/designbyrimey.png?raw=true" alt="" /></div>
+<div align="center"><img src="../blob/master/images/designbyrimey.png?raw=true" alt="" /></div>
 <br />
 
 Pour ajouter la vidéo de Rimey, il vous faudra ajouter une source "__Média__" et y sélectionner le fichier vidéo précédemment téléchargée après avoir coché la case "__Fichier local__".
@@ -143,7 +143,7 @@ Si ce n'est pas le cas, cochez la case permettant de lire la vidéo en boucle.
 
 ### Informations
 
-<div align="center"><img src="../blob/themes/images/files.png?raw=true" alt="" /></div>
+<div align="center"><img src="../blob/master/images/files.png?raw=true" alt="" /></div>
 <br />
 
 Maintenant il vous reste à ajouter une source "__Texte__" en cochant la première case à cocher "__Lire depuis un fichier__" pour choisir un des fichiers généré par RocketStats. Pour plus de simplicité, vous pouvez glisser les fichiers qui vous intéressent (un par un) directement dans la fenêtre d'aperçu d'OBS.
@@ -154,7 +154,7 @@ Pour utiliser la police d'écriture utilisée par Rimey, cherchez "__Police__" a
 
 ### Images
 
-<div align="center"><img src="../blob/themes/images/rank.png?raw=true" alt="" /></div>
+<div align="center"><img src="../blob/master/images/rank.png?raw=true" alt="" /></div>
 <br />
 
 Nous mettons aussi à disposition deux fichiers HTML qui sont à ajoutés avec une source de "__Navigateur__" dans OBS, mais vous pouvez aussi glisser ces pages dans le logiciel. Ils sont trouvable au même endroit dans le dossier "__[RocketStats_images](#informations)__".
