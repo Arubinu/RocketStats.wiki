@@ -90,7 +90,7 @@ The menu is toggled using the RS logo visible on the left on the "__Play__" butt
 <div align="center"><img src="../blob/master/images/INT/menu-top.png?raw=true" alt="1st part"></div>
 <br />
 
-1. By ticking this box, you will enable output files. You can use these to integrate RS data into your stream by using a third-party software (i.g. OBS).<br />***Note:*** Check the `Capture third-party overlays` box on the OBS game capture to make the RS overlay visible to your viewers,
+1. Ticking this box will enable InGame overlay.<br />***Note:*** Check the `Capture third-party overlays` box on the OBS game capture to make the RS overlay visible to your viewers,
 2. Choose how do you want to display your stats,
     - __Session__: Data will be zeroed when you start RL and the plugin is loaded,
     - __Gamemode__: Same as "__Session__" but stats are separated between each mode,
@@ -104,7 +104,7 @@ The menu is toggled using the RS logo visible on the left on the "__Play__" butt
 <div align="center"><img src="../blob/master/images/INT/menu-bottom.png?raw=true" alt="2nd part"></div>
 <br />
 
-1. Ticking this box will enable InGame overlay,
+1. By ticking this box, you will enable output files. You can use these to integrate RS data into your stream by using a third-party software (i.g. OBS),
 2. Open RocketStats folder to manage installed themes and view OBS files,
 3. Reload current theme file from disk ("__A__" button reloads all themes to add or delete some),
 4. Reset all saved stats,
