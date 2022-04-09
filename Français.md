@@ -90,7 +90,7 @@ Le menu s'affiche et se masque en cliquant sur le logo de RocketStats visible à
 <div align="center"><img src="../blob/master/images/FRA/menu-top.png?raw=true" alt="" /></div>
 <br />
 
-1. En cochant cette case, vous activez l'écriture des fichiers, vous permettant d'afficher les données de l'overlay dans une application tierce.<br />***Note:*** Pensez à cocher la case `Capturer les surcouches tierces` sur la capture de jeu OBS, pour que RocketStats soit visible aux spectateurs.
+1. En cochant cette case, vous activez l'overlay in-game, ce bouton n'interfère pas avec l'écriture des fichiers.<br />***Note:*** Pensez à cocher la case `Capturer les surcouches tierces` sur la capture de jeu OBS, pour que RocketStats soit visible aux spectateurs.
 2. Choisissez le mode des informations à utiliser:
     - __Session__: Les données sont remises à zéro au lancement du jeu ou l'activation du plugin,
     - __Mode de Jeu__: De la même façon que "__Session__", mais chaque mode de jeu possède ses informations,
@@ -104,7 +104,7 @@ Le menu s'affiche et se masque en cliquant sur le logo de RocketStats visible à
 <div align="center"><img src="../blob/master/images/FRA/menu-bottom.png?raw=true" alt="" /></div>
 <br />
 
-1. En cochant cette case, vous activez l'overlay in-game, ce bouton n'interfère pas avec l'écriture des fichiers,
+1. En cochant cette case, vous activez l'écriture des fichiers, vous permettant d'afficher les données de l'overlay dans une application tierce,
 2. Ouvrez le dossier de RocketStats pour avoir accès aux fichiers d'informations ou au dossier de thèmes,
 3. Permet de recharger le thème actuel, si vous y avez opérer des changements poussés dans son fichier de configuration en JSON. Le bouton "__A__" permet quand à lui, à recharger l'intégralité des thèmes, et donc d'en ajouter ou supprimer en fonction du dossier de thèmes,
 4. Réinitialise l'intégralité des informations enregistrées depuis la première activation du plugin,
