@@ -234,6 +234,10 @@ Vous trouvez le nom de l'auteur du thème (vous), sa version et sa date, etc...:
 
 ### Modifier un thème
 
+#### Avertissement
+
+__Si vous modifiez un thème de base (ceux fourni et non les thèmes supplémentaires), une mise à jour les réinitialisera.<br />Pour éviter ça, renommez le dossier du thème, ce qui en fera un thème à part entière.__
+
 #### Paramètres
 
 Chaque élément a ses propres paramètres, en voici quelques-uns:
