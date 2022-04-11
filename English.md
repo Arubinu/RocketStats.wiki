@@ -235,6 +235,10 @@ Every numerical field can be modified in the RocketStats menu.
 
 ### Edit a theme
 
+#### Warning
+
+__If you modify a basic theme (those provided and not the additional themes), an update will reset them.<br />To avoid this, rename the theme folder, which will make it a theme in its own right.__
+
 #### Parameters
 
 Each element is made up of several parameters:
